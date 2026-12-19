@@ -1,0 +1,11 @@
+{
+  "common": {
+    "appName": "MIY",
+    "loading": "Loading…"
+  },
+  "home": {
+    "title": "Setup complete",
+    "apiStatus": "API status: {{status}}",
+    "apiUnreachable": "API unreachable: {{message}}"
+  }
+}

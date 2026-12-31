@@ -2,6 +2,7 @@
   "expo": {
     "name": "Meal It Yourself",
     "slug": "miy",
+    "owner": "mealityourself",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -40,6 +41,11 @@
     "scheme": "miy",
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f543ae84-6f4d-4b4c-81f3-77c67cc23738"
+      }
     }
   }
 }

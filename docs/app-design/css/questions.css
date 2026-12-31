@@ -1,0 +1,193 @@
+/* The answer side of the 15 questions. One quiet tint per section, white seams, solid green when chosen.
+   Every compartment is made alike: words top left, tick top right, food bottom right, pushed past the edge.
+   The tray is a width container, so the same rules serve a phone, a tablet and the right half of a desktop. */
+.q{--tint:var(--mint);--head-h:272px;--free:calc(var(--view) - var(--head-h) - var(--slab))}
+.q:is([data-q='6'],[data-q='7'],[data-q='8'],[data-q='9'],[data-q='10'],[data-q='11']){--tint:var(--butter)}
+.q:is([data-q='12'],[data-q='13']){--tint:var(--peach)}
+.tray[class*=q]{container:tray/inline-size}
+.q-wide{display:none}.q-nb{white-space:nowrap}
+.q-fill{display:grid;min-width:0}
+.tray{border-top:2px solid var(--white)}
+/* A header of the tiles' own colour stands apart: a wider seam */
+.q:is([data-q='1'],[data-q='2'],[data-q='3'],[data-q='4'],[data-q='5'],[data-q='12'],[data-q='13']) .tray{border-top-width:6px}
+
+/* ===== The frame (its shared rules are in base.css) ===== */
+/* Phrases stay whole while they fit on a line, whatever the size of the letters */
+.q h1 .ph{display:inline-block;white-space:normal}
+/* Skip stands beside Continue while nothing is picked */
+/* Its two words can't break, so they are set at the size of the longer titles */
+.q[data-q='7'] h1.short{font-size:var(--title-long);line-height:1.08;max-width:16ch}
+.foot:has(.q-skip:not([hidden])){display:grid;grid-template-columns:minmax(0,1fr) auto}
+.q-skip{min-width:104px;padding:0 20px;text-align:center;font:700 1.25rem/1 var(--display);background:var(--tint);color:var(--ink)}
+.foot:has(.q-skip:not([hidden])) .slab[aria-disabled=true] .ic{display:none}
+
+/* ===== A compartment ===== */
+.tray .cell{--in:16px;--from:16px;position:relative;isolation:isolate;overflow:clip;min-width:0;width:100%;display:flex;flex-direction:column;padding:var(--in) var(--in) var(--in) var(--from);background:var(--tint);color:var(--ink);cursor:pointer}
+.tray .cell.on,.q-fold.on{background:var(--green)}.q-fold>.cell.on{background:none}
+.cell>input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;z-index:2}
+/* The focus ring lies above the food */
+.tray .cell:focus-visible{outline:0}.tray .cell:is(:focus-visible,:has(:focus-visible))::after{content:'';position:absolute;inset:0;z-index:3;border:4px solid var(--ink);border-radius:inherit;pointer-events:none}
+.q-w{display:block;min-width:0;position:relative;z-index:1}
+.q-w b{display:block;padding-right:36px;font:700 clamp(1.25rem,5.4cqw,2rem)/1.12 var(--display);overflow-wrap:break-word}
+.q-w small{display:block;margin:4px -8px 0 0;font:400 clamp(1rem,2.7cqw,1.1875rem)/1.25 var(--text-face);text-wrap:balance}
+.cell>.tick{position:absolute;z-index:1;top:var(--in);right:var(--in)}
+.cell.on>.tick .ic{animation:q-pop var(--t-mark) var(--e-slide)}@keyframes q-pop{from{transform:scale(0)}}
+/* The food's box is what the words leave free. --p is the plate: one size in a whole grid, so the set reads as one service. */
+.q-art{display:block;position:relative;flex:1 1 0;min-height:var(--art,60px);margin:4px calc(var(--in)*-1) calc(var(--in)*-1) calc(var(--from)*-1);container-type:size;pointer-events:none}
+.q-art .plate{--w:min(var(--p,140px),104cqw);position:absolute;width:var(--w);right:calc(var(--w)*-.22);top:max(0px,calc(100cqh - var(--w)*.78));transition:transform var(--t-slide) var(--e-land)}
+.cell.on .q-art .plate{transform:rotate(-14deg)}
+.tray .cell.locked{cursor:default}.locked .q-art,.locked>.tick{opacity:.4}.locked .q-w{color:var(--grey)}
+/* A sign on an empty plate, in the part of it that shows */
+.q-sign{position:absolute;left:39%;top:min(39%,50cqh);width:min(34%,64cqh);translate:-50% -50%;color:var(--deep)}.q-sign .ic{width:100%;height:auto}
+
+/* A band: words in the middle of its height, a bigger plate cut by three walls */
+.tray .band{justify-content:center;padding-right:calc(var(--side) + 8px);--side:42%}
+.band .q-w b{padding-right:0;font-size:clamp(1.625rem,6.4cqw,2.75rem)}.band .q-w small{font-size:clamp(1rem,2.8cqw,1.25rem);text-wrap:balance}
+.q-art.side{position:absolute;inset:0 0 0 auto;margin:0;min-height:0;width:var(--side)}
+.q-art.side .plate{--w:max(128cqh,122cqw);left:0;right:auto;top:calc(50cqh - var(--w)/2)}
+/* On food the tick keeps a thin ring of the field round it, as if cut out of the plate */
+.band>.tick{box-shadow:inset 0 0 0 2px var(--grey),0 0 0 5px var(--tint)}.band.on>.tick{box-shadow:0 0 0 5px var(--green)}
+
+/* ===== Grids. White seams, and nothing grows. ===== */
+.choices,.q-quick,.q-rows,.q-goal{min-width:0;display:grid;gap:2px;background:var(--white)}
+.q-four,.q-six,.q-shops,.q-kitchen,.q-pantry{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.q-four{grid-auto-rows:minmax(min-content,1fr);--p:max(150px,var(--free)*.4)}
+.q-six,.q-shops,.q-kitchen,.q-pantry{grid-auto-rows:auto;--p:max(132px,var(--free)*.285)}
+.q-shops .cell:nth-child(5),.q-pantry .cell:nth-child(5){grid-column:1/-1}
+/* Words in the left column start on the same line as the title */
+.tray :is(.q-four,.q-six,.q-shops,.q-pantry)>.cell:nth-child(odd),.q-kitchen>.cell:is(:nth-child(1),:nth-child(3),:nth-child(4)),.tray .band,.q-quick .cell:first-child,.q-rows .cell,.tray .q-none{--from:var(--pad)}
+
+/* 2 Shops: each shop's sign on a plate */
+.q-shops .plate img{position:absolute;left:39%;top:min(39%,52cqh);width:max(56px,38%);height:auto;translate:-50% -50%;border-radius:22%}
+.q-shops .band .q-w b{font-size:clamp(1.25rem,5.4cqw,2rem)}
+/* 3 People: the number is the picture, so it stands where the food would */
+.q-people .q-w{order:-1}.q-people .q-w small{margin:0;padding-right:36px;font:700 clamp(1.25rem,4.6cqw,1.75rem)/1.12 var(--display)}
+.q-num{display:block;flex:1 1 0;min-height:5rem;container-type:size;margin:8px 0 0}
+.q-num b{position:absolute;right:.05em;bottom:.06em;display:flex;align-items:flex-start;font:700 min(122cqh,112cqw,20rem)/.76 var(--display);letter-spacing:-.04em}.q-num i{font-size:.46em;line-height:.8;font-style:normal;margin:.42em 0 0 .06em}
+/* 4 and 10 */
+.q-bands{grid-auto-rows:minmax(min-content,1fr)}.q-bands .cell{min-height:7rem}
+
+/* 5 and 7 Days: seven plates on one flat field, 2, 3 and 2 */
+.tray.q5{grid-template-rows:auto minmax(0,1fr);gap:2px}.tray.q7{grid-template-rows:minmax(0,1fr) auto;gap:2px}
+.q-quick{grid-template-columns:1fr 1fr}
+.tray .q-quick .cell,.tray .q-none{flex-direction:row;align-items:center;justify-content:space-between;gap:8px;min-height:64px;padding-block:8px}
+.q-quick .cell>.tick,.q-none>.tick{position:static}.q-quick .q-w b,.q-none .q-w b{padding:0}
+.q-table{display:grid;align-content:center;container-type:size;min-height:19rem;background:var(--tint)}
+.q-table .choices{background:none;gap:0}
+.q-days{--d:min(calc((100cqw - 20px)/3.04),calc((100cqh - 28px)/2.84),230px);grid-template-columns:repeat(6,calc(var(--d)*.51));justify-content:center}
+.tray .q-days .cell{--in:0px;--from:0px;grid-column:span 2;width:var(--d);height:var(--d);margin:0 auto calc(var(--d)*-.09);border-radius:50%;overflow:visible;align-items:center;justify-content:center;background:none}
+.q-days .cell:nth-child(1),.q-days .cell:nth-child(6){grid-column:2/span 2}.tray .q-days .cell:nth-child(n+6){margin-bottom:0}
+.q-dish{position:absolute;inset:0}.q-dish .plate{transition:transform var(--t-slide) var(--e-land)}.on .q-dish .plate{transform:rotate(-14deg)}
+.q-dish i{position:absolute;inset:10.5%;border-radius:50%;background:var(--green);opacity:0}.on .q-dish i{opacity:1}
+.q-day{position:relative;font:700 max(1.25rem,calc(var(--d)*.22))/1 var(--display)}
+.q-day .ic{position:absolute;left:50%;bottom:calc(100% + 1px);width:calc(var(--d)*.25);height:calc(var(--d)*.25);translate:-50% 0;visibility:hidden}
+.on>.q-day{translate:0 calc(var(--d)*.12)}.on>.q-day .ic{visibility:visible;animation:q-pop var(--t-mark) var(--e-slide)}
+
+/* 8 Allergies: five rows. The field opens inside its own row. */
+.q-rows{grid-auto-rows:auto}
+.q-fold{min-width:0;display:flex;flex-direction:column;background:var(--tint)}
+.tray .q-rows .cell{flex:1 0 auto;flex-direction:row;align-items:center;gap:16px;min-height:60px;padding-block:6px}
+.q-rows .cell>.tick{position:static;margin-left:auto}.q-rows .q-w b{padding:0;font-size:clamp(1.375rem,5.4cqw,2.25rem)}
+.q-glyph{display:grid;place-items:center;flex:none;width:clamp(48px,11cqw,76px);aspect-ratio:1;border-radius:50%;background:var(--white)}
+.q-glyph svg{width:60%;height:60%}
+.q-inside{padding:0 var(--pad) 16px}
+
+/* 9 Dislikes: six foods, then the ones the person adds as low rows, and a field below */
+.tray.q9{grid-template-rows:1fr auto;gap:2px}.tray.q9:has(.q-band){grid-template-rows:auto 1fr auto}
+.q-band{display:flex;align-items:center;gap:16px;padding:12px var(--pad);background:var(--white);font:500 1.0625rem/1.4rem var(--text-face)}.q-band .plate{width:56px}
+.tray .chip{gap:0;border-radius:0;box-shadow:none;align-items:stretch;font:inherit}
+.q-chips{--p:max(118px,var(--free)*.24);--art:48px}
+.tray .q-chips .q-own{flex-direction:row;align-items:center;justify-content:space-between;gap:12px;min-height:60px;padding-block:10px}
+.q-chips .q-own .tick{position:static}.q-chips .q-own .q-w{flex:1}.q-chips .q-own .q-w b{padding:0;overflow-wrap:anywhere}.q-chips .q-own:last-child:nth-child(odd){grid-column:1/-1}
+.q-add{padding:12px var(--pad) 16px;background:var(--white)}
+.q-join{display:flex;gap:8px}.q-join .field{flex:1;min-width:0}
+.q-addb{flex:none;min-width:84px;min-height:60px;padding:0 20px;border-radius:16px;text-align:center;font:700 1.25rem/1 var(--display);background:var(--line)}
+.q-addb.ready{background:var(--ink);color:var(--white)}.q-addb.ready:focus-visible{outline-color:var(--white)}
+.q-said{font:500 1rem/1.375rem var(--text-face)}.q-said:not(:empty){padding-top:10px}
+.q-said:has(.pill){display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}.q-said:has(.pill) span{flex:1 1 11rem}
+
+/* 11 Vibe: three small plates in the title fill up */
+.q-of3{display:flex;align-items:center;gap:6px;margin-top:8px;font:500 1rem/1.5rem var(--text-face)}
+.q-of3 i{width:20px;height:20px;border-radius:50%;background:var(--white);box-shadow:inset 0 0 0 2px var(--ink)}.q-of3 i.full{background:var(--green)}.q-of3 span{margin-left:6px}
+
+/* Two lines under most names here, so the food is larger and cut deeper */
+.q-kitchen,.q-pantry{--p:max(150px,var(--free)*.35)}
+/* The masala box lies low in its band, clear of the tick */
+.q-pantry .band .side .plate{--w:max(118cqh,96cqw);left:auto;right:calc(var(--w)*-.12);top:max(48px,calc(100cqh - var(--w)*.72))}
+/* 12 Kitchen: the fridge stands two compartments tall. Things that aren't plates have their own outline. */
+.q-kitchen .cell:nth-child(5){grid-area:2/2/4/3}.q-kitchen .cell:nth-child(4){grid-area:3/1}
+.q-kitchen .plate,.q-pantry .plate{border-radius:0}
+.q-kitchen .cell:nth-child(5) .plate{--w:min(80cqw,70cqh,300px);aspect-ratio:160/246;top:auto;bottom:-6cqh;right:-9cqw}
+.q-kitchen .cell:nth-child(5).on .plate{transform:rotate(-4deg)}
+.tray.q13{grid-template-rows:1fr auto;gap:2px}
+
+.q-note{display:flex;gap:12px;align-items:flex-start;padding:14px var(--pad);font:400 1rem/1.375rem var(--text-face);background:var(--white)}
+
+/* 14 Target */
+.tray.q14{grid-template-rows:1fr auto}
+.tray .q-goal .cell{flex:1 0 auto;min-height:8rem}
+.q-goal .q-inside{padding-top:4px}
+.q-unit{display:flex;align-items:center;border:2px solid var(--grey);border-radius:16px;background:var(--white);overflow:clip}.q-unit .field{flex:1;min-width:0;min-height:56px;border:0;border-radius:0;background:none;font:700 1.5rem/1 var(--text-face)}
+.q-unit span{padding-right:16px;font:400 1.0625rem/1 var(--text-face)}
+.q-unit:focus-within{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}.q-unit .field:focus{padding:0 16px}
+.q-unit:has([aria-invalid=true]){border-color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.q-unit .field[aria-invalid=true]{border:0;padding:0 16px}
+
+/* 15 Budget: one enormous amount */
+.tray.q15{grid-template-rows:1fr auto;gap:2px}.tray.q15:has(.q-differs){grid-template-rows:auto 1fr auto}
+.q-differs{padding:14px var(--pad) 16px;font:500 1.0625rem/1.4 var(--text-face)}.q-differs div{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.q-purse{display:flex;flex-direction:column;justify-content:center;padding:20px var(--pad);background:var(--tint)}
+.q-amt{font:700 min(27cqw,16rem)/.86 var(--display);letter-spacing:-.045em;margin-left:-.03em;white-space:nowrap}
+.q-per{margin-top:12px;font:400 clamp(1.0625rem,3cqw,1.5rem)/1.3 var(--text-face)}
+.q-slide{display:flex;align-items:center;gap:12px;margin-top:24px}
+.q-slide .round{width:56px;height:56px}.q-slide .round[aria-disabled=true]{background:var(--line)}
+.q-range{--at:calc(28px + var(--p,0)*(100% - 56px));position:relative;flex:1;height:56px;min-width:0}
+.q-range::before,.q-range i{content:'';position:absolute;left:0;top:22px;height:12px;width:100%;border-radius:99px;background:var(--white)}.q-range i{width:var(--at);background:var(--deep)}
+.q-range input{appearance:none;position:relative;display:block;width:100%;height:56px;margin:0;background:none;cursor:pointer;outline:0}
+.q-range input::-webkit-slider-runnable-track{height:56px;background:none}
+.q-range input::-webkit-slider-thumb{appearance:none;width:56px;height:56px;border:0;border-radius:50%;background:var(--deep);cursor:grab;box-shadow:inset 0 0 0 4px var(--deep),inset 0 0 0 18px var(--white)}
+.q-range input::-moz-range-track{height:56px;background:none}
+.q-range input::-moz-range-thumb{width:56px;height:56px;border:0;border-radius:50%;background:var(--deep);cursor:grab;box-shadow:inset 0 0 0 4px var(--deep),inset 0 0 0 18px var(--white)}
+.q-range input:active::-webkit-slider-thumb{cursor:grabbing;box-shadow:inset 0 0 0 4px var(--deep),inset 0 0 0 12px var(--white)}
+.q-range:has(:focus-visible){outline:3px solid var(--ink);outline-offset:4px;border-radius:99px}
+.q-sums{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--white)}.q-sums p{min-width:0;padding:16px 16px 16px;background:var(--tint);font:400 clamp(1rem,2.8cqw,1.25rem)/1.3 var(--text-face)}.q-sums p:first-child{padding-left:var(--pad)}
+.q-sums b{display:block;font:700 clamp(2.25rem,10cqw,5rem)/1 var(--display);letter-spacing:-.02em;margin-bottom:4px}
+
+@media(hover:hover){
+ .tray .cell:not(.on,.locked):hover .plate{transform:rotate(-7deg)}
+ .tray .cell:not(.on,.locked):hover>.tick{box-shadow:inset 0 0 0 4px var(--ink)}.tray .band:not(.on):hover>.tick{box-shadow:inset 0 0 0 4px var(--ink),0 0 0 5px var(--tint)}
+ .q-addb.ready:hover,.q-skip:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+}
+
+/* ===== Phones: the header is as tall on every question, so the answers never jump. Q15's may grow. ===== */
+@media(min-height:701px){.q .stage{min-height:calc(var(--safe-t) + var(--head-h))}}
+/* With larger letters the plate makes room for the words, down to nothing at twice the size */
+.q{--th:260px}.q .thali{width:clamp(0px,calc(var(--th) + 160px - 10rem),var(--th));height:auto;aspect-ratio:1}
+@media(max-width:380px){.q{--th:220px}}@media(max-width:350px){.q{--th:200px}}
+/* Six or more things to choose from: tighter tiles leave more room for the food */
+.tray :is(.q-six,.q-kitchen,.q-pantry)>.cell:not(.band,.q-own){--in:14px}
+/* Small phones: the food gives way first */
+@media(max-height:700px){.q{--head-h:236px;--art:44px}.q .stage{padding-bottom:14px}
+ /* All five allergies fit: no thali, the title on one line */
+ .q[data-q='8'] .thali{display:none}.q[data-q='8'] .stage{padding-bottom:10px}.q[data-q='8'] .help{margin-top:6px;line-height:1.3}
+}
+
+/* ===== Wider trays: tablets and the right half of a desktop ===== */
+
+/* A phone on its side: the same split, with phone-sized parts */
+
+/* Letters twice as large on a small screen: one compartment per row, and less picture beside the words */
+@container tray (max-width:17.5rem){
+ .choices:is(.q-four,.q-six,.q-shops,.q-kitchen,.q-pantry),.q-sums,.q-quick{grid-template:none;grid-template-columns:minmax(0,1fr)}
+ .choices:not(.q-days)>.cell:nth-child(n){grid-area:auto}.q-kitchen .cell:nth-child(5) .q-art{min-height:9rem}
+ .tray .band{--side:26%}.band .q-w b{font-size:1.25rem}
+}
+/* The narrowest phones: whole words beside the tick, whole shop signs, and a hint that keeps to one line */
+@media(max-width:350px){
+ .q-w b{padding-right:30px;min-height:26px;font-size:1.125rem}.band .q-w b{font-size:1.5rem}.q-people .q-w small{font-size:1.125rem;padding-right:30px}
+ .q-shops{--art:76px}.q-skip{min-width:76px;padding:0 12px}.foot:has(.q-skip:not([hidden])) .slab{padding-right:4px}
+}
+/* Tablets and up: words in rows start on the same line as the title and Continue */
+
+.q-pantry .q-w small,.q-four .q-w small{padding-right:36px}
+/* Desktop: the options start at the very top, like the header beside them */
+

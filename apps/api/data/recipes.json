@@ -1,0 +1,5202 @@
+[
+  {
+    "id": "R01",
+    "title": "3-Egg Masala Omelette & Toast",
+    "meal": "Breakfast",
+    "cuisine": "Indian",
+    "diet": "Eggetarian",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 10,
+    "waitingMin": 0,
+    "kcal": 439,
+    "protein": 25,
+    "ingredients": [
+      {
+        "name": "Egg",
+        "quantity": "3",
+        "grams": 150
+      },
+      {
+        "name": "Onion",
+        "quantity": "¼ cup chopped",
+        "grams": 40
+      },
+      {
+        "name": "Tomato",
+        "quantity": "2 tbsp chopped",
+        "grams": 25
+      },
+      {
+        "name": "Green chili",
+        "quantity": "1",
+        "grams": 4
+      },
+      {
+        "name": "Coriander leaves",
+        "quantity": "2 tbsp",
+        "grams": 5
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Bread",
+        "quantity": "2 slices",
+        "grams": 60
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Whisk the eggs with the onion, tomato, chili, coriander, turmeric, chili powder and salt.",
+      "Heat the oil in a pan on medium and pour in the eggs.",
+      "Cook 2 minutes, flip, and cook 2 minutes more until set.",
+      "Toast the bread and serve."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=IqKPgwIrJ7s"
+    ],
+    "allergens": [
+      "Egg",
+      "Gluten"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R02",
+    "title": "No-Cook Overnight Oats",
+    "meal": "Breakfast",
+    "cuisine": "Continental",
+    "diet": "Vegetarian",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 5,
+    "waitingMin": 420,
+    "kcal": 517,
+    "protein": 19,
+    "ingredients": [
+      {
+        "name": "Rolled oats",
+        "quantity": "½ cup",
+        "grams": 50
+      },
+      {
+        "name": "Milk, toned",
+        "quantity": "200 ml",
+        "grams": 205
+      },
+      {
+        "name": "Peanut butter",
+        "quantity": "1 tbsp",
+        "grams": 16
+      },
+      {
+        "name": "Chia seeds (optional)",
+        "quantity": "1 tsp",
+        "grams": 4
+      },
+      {
+        "name": "Banana",
+        "quantity": "1",
+        "grams": 100
+      }
+    ],
+    "steps": [
+      "Mix the oats, milk, peanut butter and seeds in a jar or bowl.",
+      "Cover and leave in the fridge overnight.",
+      "Slice the banana on top in the morning and eat cold."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=ugDRiAO8CcE"
+    ],
+    "safety": "Keep in the fridge the whole time, never on the counter.",
+    "makeItVegan": "Use soy or oat milk",
+    "allergens": [
+      "Gluten",
+      "Milk",
+      "Peanut"
+    ],
+    "equipment": [
+      "Fridge"
+    ]
+  },
+  {
+    "id": "R03",
+    "title": "Paneer-Stuffed Moong Dal Chilla (makes 2)",
+    "meal": "Breakfast",
+    "cuisine": "North Indian",
+    "diet": "Vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 20,
+    "waitingMin": 120,
+    "kcal": 638,
+    "protein": 39,
+    "ingredients": [
+      {
+        "name": "Yellow moong dal",
+        "quantity": "½ cup, soaked 2 hours",
+        "grams": 100
+      },
+      {
+        "name": "Ginger",
+        "quantity": "½ inch",
+        "grams": 4
+      },
+      {
+        "name": "Green chili",
+        "quantity": "1",
+        "grams": 4
+      },
+      {
+        "name": "Cumin seeds",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Paneer",
+        "quantity": "80g crumbled",
+        "grams": 80
+      },
+      {
+        "name": "Onion",
+        "quantity": "2 tbsp chopped",
+        "grams": 20
+      },
+      {
+        "name": "Chaat masala",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Drain the soaked dal. Grind it with the ginger, chili, cumin, salt and ¼ cup water into a smooth batter.",
+      "Mix the paneer, onion and chaat masala.",
+      "Spread half the batter like a dosa on a hot tawa and drizzle a little oil.",
+      "Cook 2–3 minutes until golden, then flip for 1 minute.",
+      "Add half the paneer mix, fold and serve. Repeat for the second one."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=otf5FfPFWXk"
+    ],
+    "makeItVegan": "Use crumbled tofu for paneer",
+    "allergens": [
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Tawa",
+      "Mixer"
+    ]
+  },
+  {
+    "id": "R04",
+    "title": "Classic Peanut Poha",
+    "meal": "Breakfast",
+    "cuisine": "Indian",
+    "diet": "Vegan",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 15,
+    "waitingMin": 0,
+    "kcal": 460,
+    "protein": 13,
+    "ingredients": [
+      {
+        "name": "Poha, thick",
+        "quantity": "1 cup",
+        "grams": 70
+      },
+      {
+        "name": "Peanuts",
+        "quantity": "2 tbsp",
+        "grams": 18
+      },
+      {
+        "name": "Green peas",
+        "quantity": "¼ cup",
+        "grams": 35
+      },
+      {
+        "name": "Onion",
+        "quantity": "1 small, chopped",
+        "grams": 70
+      },
+      {
+        "name": "Mustard seeds",
+        "quantity": "½ tsp",
+        "grams": 1.7
+      },
+      {
+        "name": "Curry leaves",
+        "quantity": "6–8",
+        "grams": 1
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Green chili",
+        "quantity": "1",
+        "grams": 4
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Lemon juice",
+        "quantity": "½ lemon",
+        "grams": 15
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Rinse the poha in a strainer, drain, and leave it to soften.",
+      "Heat the oil. Fry the peanuts for 2 minutes, then add the mustard seeds and let them pop.",
+      "Add the onion, curry leaves, chili, peas and turmeric. Cook 3–4 minutes.",
+      "Toss in the poha and salt. Cover for 2 minutes on low.",
+      "Switch off and squeeze lemon on top."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=LAcFkm5Soq8"
+    ],
+    "allergens": [
+      "Mustard",
+      "Peanut"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R05",
+    "title": "Masala Dosa & Coconut Chutney (makes 4)",
+    "meal": "Breakfast",
+    "cuisine": "Karnataka",
+    "diet": "Vegan",
+    "tags": [],
+    "serves": 2,
+    "activeMin": 40,
+    "waitingMin": 0,
+    "kcal": 558,
+    "protein": 14,
+    "ingredients": [
+      {
+        "name": "Idli / dosa batter",
+        "quantity": "1.5 cups, store-bought",
+        "grams": 360
+      },
+      {
+        "name": "Potato",
+        "quantity": "2 medium, boiled",
+        "grams": 250
+      },
+      {
+        "name": "Onion",
+        "quantity": "1, sliced",
+        "grams": 100
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Oil",
+        "quantity": "3 tsp",
+        "grams": 13.5
+      },
+      {
+        "name": "Fresh coconut, grated",
+        "quantity": "½ cup grated",
+        "grams": 40
+      },
+      {
+        "name": "Roasted chana dal",
+        "quantity": "2 tbsp",
+        "grams": 20
+      },
+      {
+        "name": "Green chili",
+        "quantity": "2",
+        "grams": 8
+      },
+      {
+        "name": "Ginger",
+        "quantity": "½ inch",
+        "grams": 4
+      },
+      {
+        "name": "Mustard seeds",
+        "quantity": "1 tsp",
+        "grams": 3.3
+      },
+      {
+        "name": "Curry leaves",
+        "quantity": "10",
+        "grams": 1.5
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Filling: heat 1 tsp oil, pop half the mustard seeds, then fry the onion, 1 chili and half the curry leaves until soft. Add turmeric, salt and the mashed potatoes, and mix for 2 minutes.",
+      "Chutney: blend the coconut, roasted chana dal, 1 chili, ginger, salt and ¼ cup water.",
+      "Heat ½ tsp oil, pop the remaining mustard seeds with the curry leaves, and pour over the chutney.",
+      "Spread a ladle of batter thinly on a hot tawa, drizzle oil and roast until crisp.",
+      "Add a spoon of filling, fold and serve with chutney. Makes about 4 dosas."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=N-4EFimMqIs",
+      "https://www.youtube.com/watch?v=KNYg9dMUsnY"
+    ],
+    "safety": "Keep fresh chutney in the fridge and finish it the same day.",
+    "allergens": [
+      "Coconut",
+      "Mustard"
+    ],
+    "equipment": [
+      "Stove",
+      "Tawa",
+      "Mixer",
+      "Pot"
+    ]
+  },
+  {
+    "id": "R06",
+    "title": "Aloo-Paneer Paratha (makes 2)",
+    "meal": "Breakfast",
+    "cuisine": "North Indian",
+    "diet": "Vegetarian",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 40,
+    "waitingMin": 0,
+    "kcal": 665,
+    "protein": 25,
+    "ingredients": [
+      {
+        "name": "Atta",
+        "quantity": "¾ cup",
+        "grams": 90
+      },
+      {
+        "name": "Potato",
+        "quantity": "1 medium, boiled",
+        "grams": 120
+      },
+      {
+        "name": "Paneer",
+        "quantity": "60g crumbled",
+        "grams": 60
+      },
+      {
+        "name": "Garam masala",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Amchur",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Green chili",
+        "quantity": "1",
+        "grams": 4
+      },
+      {
+        "name": "Oil",
+        "quantity": "2 tsp",
+        "grams": 9
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Knead the atta with about ¼ cup water into a soft dough. Rest it while you make the filling.",
+      "Mix the mashed potato, paneer, chopped chili, garam masala, amchur and salt.",
+      "Divide the dough into 2 balls, stuff each with filling and seal.",
+      "Roll out gently with a little dry atta.",
+      "Roast on a hot tawa with oil until golden on both sides."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=Zs6Lb2d7Ed4"
+    ],
+    "makeItVegan": "Use tofu for paneer",
+    "allergens": [
+      "Gluten",
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Tawa",
+      "Rolling pin"
+    ]
+  },
+  {
+    "id": "R07",
+    "title": "Steamed Idli & Quick Cooker Sambar (6 idlis)",
+    "meal": "Breakfast",
+    "cuisine": "South Indian",
+    "diet": "Vegan",
+    "tags": [],
+    "serves": 2,
+    "activeMin": 40,
+    "waitingMin": 0,
+    "kcal": 509,
+    "protein": 20,
+    "ingredients": [
+      {
+        "name": "Idli / dosa batter",
+        "quantity": "1.5 cups",
+        "grams": 360
+      },
+      {
+        "name": "Toor dal",
+        "quantity": "½ cup",
+        "grams": 100
+      },
+      {
+        "name": "Carrot",
+        "quantity": "½ cup chopped",
+        "grams": 60
+      },
+      {
+        "name": "Beans",
+        "quantity": "½ cup chopped",
+        "grams": 50
+      },
+      {
+        "name": "Onion",
+        "quantity": "1 small",
+        "grams": 70
+      },
+      {
+        "name": "Sambar powder",
+        "quantity": "1 tbsp",
+        "grams": 7
+      },
+      {
+        "name": "Tamarind paste",
+        "quantity": "1 tsp",
+        "grams": 6
+      },
+      {
+        "name": "Mustard seeds",
+        "quantity": "½ tsp",
+        "grams": 1.7
+      },
+      {
+        "name": "Curry leaves",
+        "quantity": "8",
+        "grams": 1
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Pressure-cook the dal, vegetables and 2 cups water for 3–4 whistles. Let the pressure drop on its own.",
+      "Mash lightly. Stir in the sambar powder, tamarind, salt and ½ cup water, then simmer 5 minutes.",
+      "Meanwhile steam the batter in greased idli plates for 10–12 minutes.",
+      "Heat the oil, pop the mustard seeds with the curry leaves, and pour over the sambar.",
+      "Serve 3 idlis per person with sambar."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=3yjcsbmURc8"
+    ],
+    "allergens": [
+      "Mustard"
+    ],
+    "equipment": [
+      "Stove",
+      "Pressure cooker",
+      "Idli stand",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R30",
+    "title": "Khara Bath (vegetable rava upma)",
+    "meal": "Breakfast",
+    "cuisine": "Karnataka",
+    "diet": "Vegan",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 17,
+    "waitingMin": 0,
+    "kcal": 453,
+    "protein": 13,
+    "ingredients": [
+      {
+        "name": "Rava",
+        "quantity": "½ cup",
+        "grams": 85
+      },
+      {
+        "name": "Onion",
+        "quantity": "½, chopped",
+        "grams": 50
+      },
+      {
+        "name": "Tomato",
+        "quantity": "½, chopped",
+        "grams": 50
+      },
+      {
+        "name": "Green peas",
+        "quantity": "2 tbsp",
+        "grams": 20
+      },
+      {
+        "name": "Carrot",
+        "quantity": "2 tbsp chopped",
+        "grams": 15
+      },
+      {
+        "name": "Green chili",
+        "quantity": "1",
+        "grams": 4
+      },
+      {
+        "name": "Mustard seeds",
+        "quantity": "½ tsp",
+        "grams": 1.7
+      },
+      {
+        "name": "Curry leaves",
+        "quantity": "8",
+        "grams": 1
+      },
+      {
+        "name": "Vangi bath powder",
+        "quantity": "1 tsp",
+        "grams": 2.5
+      },
+      {
+        "name": "Oil",
+        "quantity": "2 tsp",
+        "grams": 9
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Dry-roast the rava on low for 3 minutes and set aside.",
+      "Heat the oil and pop the mustard seeds. Add the curry leaves, chili, onion, peas and carrot and cook 3 minutes.",
+      "Add the tomato and vangi bath powder and cook 1 minute.",
+      "Add 1.5 cups hot water and salt and bring to a boil.",
+      "Pour in the rava slowly while stirring. Cover on low for 3 minutes."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=iTlGP59q8bQ"
+    ],
+    "allergens": [
+      "Gluten",
+      "Mustard"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R37",
+    "title": "Egg & Cheese Quesadilla",
+    "meal": "Breakfast",
+    "cuisine": "Mexican-style",
+    "diet": "Eggetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 12,
+    "waitingMin": 0,
+    "kcal": 408,
+    "protein": 22,
+    "ingredients": [
+      {
+        "name": "Chapati / phulka",
+        "quantity": "1 large",
+        "grams": 60
+      },
+      {
+        "name": "Egg",
+        "quantity": "2, beaten",
+        "grams": 100
+      },
+      {
+        "name": "Cheese",
+        "quantity": "2 tbsp grated",
+        "grams": 15
+      },
+      {
+        "name": "Onion",
+        "quantity": "1 tbsp chopped",
+        "grams": 10
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "1 tbsp chopped",
+        "grams": 10
+      },
+      {
+        "name": "Chili flakes",
+        "quantity": "¼ tsp",
+        "grams": 0.5
+      },
+      {
+        "name": "Oregano",
+        "quantity": "¼ tsp",
+        "grams": 0.3
+      },
+      {
+        "name": "Butter",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Beat the eggs with the onion, capsicum and salt.",
+      "Melt the butter in a pan on medium-low and pour in the eggs.",
+      "Lay the chapati on top while the egg is still wet so it sticks. Cook 2 minutes until set.",
+      "Flip. Sprinkle the cheese, chili flakes and oregano on one half.",
+      "Fold over and toast both sides until crisp and the cheese melts."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=8WGcYyXB-gM"
+    ],
+    "allergens": [
+      "Egg",
+      "Gluten",
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R49",
+    "title": "Masala Cheese & Corn Stuffed Omelette",
+    "meal": "Breakfast",
+    "cuisine": "Indian",
+    "diet": "Eggetarian",
+    "tags": [
+      "Healthy fats & energy"
+    ],
+    "serves": 1,
+    "activeMin": 11,
+    "waitingMin": 0,
+    "kcal": 343,
+    "protein": 24,
+    "ingredients": [
+      {
+        "name": "Egg",
+        "quantity": "3",
+        "grams": 150
+      },
+      {
+        "name": "Sweet corn, boiled",
+        "quantity": "¼ cup",
+        "grams": 40
+      },
+      {
+        "name": "Cheese",
+        "quantity": "2 tbsp grated",
+        "grams": 15
+      },
+      {
+        "name": "Onion",
+        "quantity": "1 tbsp chopped",
+        "grams": 10
+      },
+      {
+        "name": "Coriander leaves",
+        "quantity": "1 tbsp chopped",
+        "grams": 3
+      },
+      {
+        "name": "Black pepper",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Butter",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Beat the eggs with the pepper, chili powder and salt.",
+      "Melt the butter in a pan on medium-low and pour in the eggs.",
+      "When almost set, pile the corn, onion, coriander and cheese on one half.",
+      "Fold over and cook 1–2 minutes until the egg is set and the cheese melts."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=_JiodBXCnwI"
+    ],
+    "allergens": [
+      "Egg",
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R08",
+    "title": "One-Pot Punjabi Rajma Chawal",
+    "meal": "Lunch & mains",
+    "cuisine": "North Indian",
+    "diet": "Vegan",
+    "tags": [],
+    "serves": 2,
+    "activeMin": 60,
+    "waitingMin": 480,
+    "kcal": 430,
+    "protein": 17,
+    "ingredients": [
+      {
+        "name": "Rajma, dry",
+        "quantity": "½ cup, soaked overnight",
+        "grams": 90
+      },
+      {
+        "name": "Onion",
+        "quantity": "1, chopped",
+        "grams": 100
+      },
+      {
+        "name": "Tomato",
+        "quantity": "2, chopped",
+        "grams": 200
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Cumin seeds",
+        "quantity": "1 tsp",
+        "grams": 2.1
+      },
+      {
+        "name": "Coriander powder",
+        "quantity": "1 tsp",
+        "grams": 2
+      },
+      {
+        "name": "Garam masala",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Rice, cooked",
+        "quantity": "2 cups",
+        "grams": 320
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Soak the rajma for at least 8 hours. Throw away the soaking water and rinse.",
+      "Heat the oil in a pressure cooker and fry the cumin, onion and ginger-garlic until brown.",
+      "Add the tomatoes and spices and cook until soft.",
+      "Add the rajma, salt and 2 cups fresh water. Cook for 6 whistles, then 10–15 minutes on low.",
+      "Let the pressure drop on its own. Check that the beans mash easily. If not, cook 2–3 more whistles.",
+      "Serve over rice."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=yLZVOBSpeIk"
+    ],
+    "safety": "Undercooked rajma can make you sick. Always discard the soaking water and cook until the beans mash easily.",
+    "allergens": [],
+    "equipment": [
+      "Stove",
+      "Pressure cooker"
+    ]
+  },
+  {
+    "id": "R09A",
+    "title": "Pan-Grilled Chicken Rice Bowl",
+    "meal": "Lunch & mains",
+    "cuisine": "Indian",
+    "diet": "Non-vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 22,
+    "waitingMin": 20,
+    "kcal": 483,
+    "protein": 40,
+    "ingredients": [
+      {
+        "name": "Chicken breast, boneless (raw)",
+        "quantity": "150g small pieces",
+        "grams": 150
+      },
+      {
+        "name": "Curd",
+        "quantity": "2 tbsp",
+        "grams": 30
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Garam masala",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "¼ cup sliced",
+        "grams": 35
+      },
+      {
+        "name": "Onion",
+        "quantity": "¼ cup sliced",
+        "grams": 35
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Rice, cooked",
+        "quantity": "1 cup, jeera rice or plain",
+        "grams": 160
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Mix the chicken with the curd, ginger-garlic, spices and salt. Rest 20 minutes in the fridge.",
+      "Heat the oil on medium-high and pan-fry the chicken for 6–8 minutes, turning, until cooked through.",
+      "Add the capsicum and onion to the same pan and toss 2 minutes.",
+      "Serve over the rice."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=X5Iav4tGONg"
+    ],
+    "safety": "Use small boneless pieces. Marinate in the fridge. Cook until no pink remains (74°C inside).",
+    "allergens": [
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R09B",
+    "title": "Pan-Grilled Paneer Rice Bowl",
+    "meal": "Lunch & mains",
+    "cuisine": "Indian",
+    "diet": "Vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 18,
+    "waitingMin": 20,
+    "kcal": 747,
+    "protein": 34,
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": "150g cubes",
+        "grams": 150
+      },
+      {
+        "name": "Curd",
+        "quantity": "2 tbsp",
+        "grams": 30
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Garam masala",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "¼ cup sliced",
+        "grams": 35
+      },
+      {
+        "name": "Onion",
+        "quantity": "¼ cup sliced",
+        "grams": 35
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Rice, cooked",
+        "quantity": "1 cup, jeera rice or plain",
+        "grams": 160
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Mix the paneer with the curd, ginger-garlic, spices and salt. Rest 20 minutes in the fridge.",
+      "Heat the oil on medium-high and pan-fry the paneer for 3–4 minutes until golden.",
+      "Add the capsicum and onion to the same pan and toss 2 minutes.",
+      "Serve over the rice."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=OTAyaMu2QyU"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R10",
+    "title": "Pressure-Cooker Soya Chunk Pulao",
+    "meal": "Lunch & mains",
+    "cuisine": "North Indian",
+    "diet": "Vegan",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 30,
+    "waitingMin": 15,
+    "kcal": 630,
+    "protein": 37,
+    "ingredients": [
+      {
+        "name": "Soya chunks, dry",
+        "quantity": "½ cup",
+        "grams": 50
+      },
+      {
+        "name": "Basmati rice, raw",
+        "quantity": "½ cup, soaked 15 min",
+        "grams": 95
+      },
+      {
+        "name": "Green peas",
+        "quantity": "¼ cup",
+        "grams": 35
+      },
+      {
+        "name": "Carrot",
+        "quantity": "¼ cup chopped",
+        "grams": 30
+      },
+      {
+        "name": "Onion",
+        "quantity": "1 small, sliced",
+        "grams": 70
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Bay leaf",
+        "quantity": "1",
+        "grams": 0.3
+      },
+      {
+        "name": "Garam masala",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Soak the soya in hot salted water for 5 minutes, then squeeze dry.",
+      "Heat the oil in a cooker. Fry the bay leaf, onion and ginger-garlic until golden.",
+      "Add the vegetables, soya and spices and stir 1 minute.",
+      "Add the drained rice, 1.25 cups water and salt. Cook for 2 whistles on medium.",
+      "Let the pressure drop on its own, then fluff with a fork."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=jy2zjZnLvc4"
+    ],
+    "allergens": [
+      "Soy"
+    ],
+    "equipment": [
+      "Stove",
+      "Pressure cooker"
+    ]
+  },
+  {
+    "id": "R11A",
+    "title": "Bachelor Chicken Kathi Roll (makes 2)",
+    "meal": "Lunch & mains",
+    "cuisine": "Kolkata-style",
+    "diet": "Non-vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 22,
+    "waitingMin": 0,
+    "kcal": 512,
+    "protein": 44,
+    "ingredients": [
+      {
+        "name": "Chicken breast, boneless (raw)",
+        "quantity": "150g thin strips",
+        "grams": 150
+      },
+      {
+        "name": "Chapati / phulka",
+        "quantity": "2",
+        "grams": 80
+      },
+      {
+        "name": "Onion",
+        "quantity": "½, sliced",
+        "grams": 50
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "½, sliced",
+        "grams": 50
+      },
+      {
+        "name": "Curd",
+        "quantity": "2 tbsp",
+        "grams": 30
+      },
+      {
+        "name": "Green chutney",
+        "quantity": "1 tbsp",
+        "grams": 15
+      },
+      {
+        "name": "Chaat masala",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Heat the oil on high. Stir-fry the chicken with salt for 5–6 minutes until cooked through.",
+      "Add the onion, capsicum and chaat masala and toss 2 minutes.",
+      "Mix the curd and green chutney and spread on warm chapatis.",
+      "Add the filling, roll tight, and toast on the tawa for 1 minute."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=OyWp--5BIfU"
+    ],
+    "safety": "Use small boneless pieces. Marinate in the fridge. Cook until no pink remains (74°C inside).",
+    "allergens": [
+      "Gluten",
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan",
+      "Tawa"
+    ]
+  },
+  {
+    "id": "R11B",
+    "title": "Bachelor Tofu Kathi Roll (makes 2)",
+    "meal": "Lunch & mains",
+    "cuisine": "Kolkata-style",
+    "diet": "Vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 18,
+    "waitingMin": 0,
+    "kcal": 512,
+    "protein": 30,
+    "ingredients": [
+      {
+        "name": "Tofu, firm",
+        "quantity": "150g strips",
+        "grams": 150
+      },
+      {
+        "name": "Chapati / phulka",
+        "quantity": "2",
+        "grams": 80
+      },
+      {
+        "name": "Onion",
+        "quantity": "½, sliced",
+        "grams": 50
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "½, sliced",
+        "grams": 50
+      },
+      {
+        "name": "Curd",
+        "quantity": "2 tbsp",
+        "grams": 30
+      },
+      {
+        "name": "Green chutney",
+        "quantity": "1 tbsp",
+        "grams": 15
+      },
+      {
+        "name": "Chaat masala",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Pat the tofu dry. Heat the oil on high and fry the tofu with salt for 3–4 minutes until golden.",
+      "Add the onion, capsicum and chaat masala and toss 2 minutes.",
+      "Mix the curd and green chutney and spread on warm chapatis.",
+      "Add the filling, roll tight, and toast on the tawa for 1 minute."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=eiYU9pc0JzM"
+    ],
+    "makeItVegan": "Use only green chutney, no curd",
+    "allergens": [
+      "Gluten",
+      "Milk",
+      "Soy"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan",
+      "Tawa"
+    ]
+  },
+  {
+    "id": "R12",
+    "title": "Quick Lemon Rice (Chitranna)",
+    "meal": "Lunch & mains",
+    "cuisine": "Karnataka",
+    "diet": "Vegan",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 8,
+    "waitingMin": 0,
+    "kcal": 509,
+    "protein": 13,
+    "ingredients": [
+      {
+        "name": "Rice, cooked",
+        "quantity": "1.5 cups, leftover",
+        "grams": 240
+      },
+      {
+        "name": "Peanuts",
+        "quantity": "2 tbsp",
+        "grams": 18
+      },
+      {
+        "name": "Mustard seeds",
+        "quantity": "½ tsp",
+        "grams": 1.7
+      },
+      {
+        "name": "Chana dal",
+        "quantity": "½ tsp",
+        "grams": 2
+      },
+      {
+        "name": "Urad dal",
+        "quantity": "½ tsp",
+        "grams": 2
+      },
+      {
+        "name": "Dried red chili",
+        "quantity": "1",
+        "grams": 1
+      },
+      {
+        "name": "Curry leaves",
+        "quantity": "8",
+        "grams": 1
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Lemon juice",
+        "quantity": "1.5 tbsp",
+        "grams": 22
+      },
+      {
+        "name": "Oil",
+        "quantity": "1.5 tsp",
+        "grams": 7
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Heat the oil and fry the peanuts, chana dal and urad dal until golden.",
+      "Add the mustard seeds, red chili and curry leaves and let them pop.",
+      "Add the turmeric, salt and rice. Toss 2–3 minutes until the rice is steaming hot.",
+      "Switch off and mix in the lemon juice."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=qM-rTlpIOLs"
+    ],
+    "safety": "Use only rice that went into the fridge soon after cooking, within a day. Reheat until steaming.",
+    "allergens": [
+      "Mustard",
+      "Peanut"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R13",
+    "title": "Street-Style 3-Egg Bhurji",
+    "meal": "Lunch & mains",
+    "cuisine": "Indian street food",
+    "diet": "Eggetarian",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 15,
+    "waitingMin": 0,
+    "kcal": 331,
+    "protein": 21,
+    "ingredients": [
+      {
+        "name": "Egg",
+        "quantity": "3",
+        "grams": 150
+      },
+      {
+        "name": "Onion",
+        "quantity": "1 small, chopped",
+        "grams": 70
+      },
+      {
+        "name": "Tomato",
+        "quantity": "1 small, chopped",
+        "grams": 70
+      },
+      {
+        "name": "Green chili",
+        "quantity": "1",
+        "grams": 4
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "½ tsp",
+        "grams": 2.5
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Garam masala",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Coriander leaves",
+        "quantity": "1 tbsp",
+        "grams": 3
+      },
+      {
+        "name": "Oil",
+        "quantity": "1.5 tsp",
+        "grams": 7
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Heat the oil and fry the onion, chili and ginger-garlic until soft.",
+      "Add the tomato, spices and salt and cook until mushy.",
+      "Crack in the eggs and scramble on low-medium heat until fully set.",
+      "Top with coriander."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=Cdp3Ze-zU3k"
+    ],
+    "allergens": [
+      "Egg"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R14A",
+    "title": "Simple Bachelor Chicken Curry & Ghee Rice",
+    "meal": "Lunch & mains",
+    "cuisine": "Indian",
+    "diet": "Non-vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 40,
+    "waitingMin": 0,
+    "kcal": 665,
+    "protein": 49,
+    "ingredients": [
+      {
+        "name": "Chicken breast, boneless (raw)",
+        "quantity": "180g small pieces",
+        "grams": 180
+      },
+      {
+        "name": "Onion",
+        "quantity": "1, chopped",
+        "grams": 100
+      },
+      {
+        "name": "Tomato",
+        "quantity": "1, chopped",
+        "grams": 100
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Garam masala",
+        "quantity": "1 tsp",
+        "grams": 2.5
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Oil",
+        "quantity": "2 tsp",
+        "grams": 9
+      },
+      {
+        "name": "Rice, cooked",
+        "quantity": "1 cup",
+        "grams": 160
+      },
+      {
+        "name": "Ghee",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Cashews",
+        "quantity": "5",
+        "grams": 8
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Heat the oil and fry the onion and ginger-garlic until brown.",
+      "Add the tomato, spices and salt and cook until soft.",
+      "Add the chicken and stir 2 minutes. Add ½ cup water, cover, and cook 15 minutes until cooked through.",
+      "Fry the cashews in the ghee and toss with the hot rice.",
+      "Serve the curry with the ghee rice."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=gHnAXFxyMMA"
+    ],
+    "safety": "Use small boneless pieces. Marinate in the fridge. Cook until no pink remains (74°C inside).",
+    "allergens": [
+      "Milk",
+      "Tree nuts"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan with lid"
+    ]
+  },
+  {
+    "id": "R14B",
+    "title": "Kadai Paneer & Ghee Rice",
+    "meal": "Lunch & mains",
+    "cuisine": "North Indian",
+    "diet": "Vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 30,
+    "waitingMin": 0,
+    "kcal": 907,
+    "protein": 37,
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": "150g cubes",
+        "grams": 150
+      },
+      {
+        "name": "Onion",
+        "quantity": "1, chopped",
+        "grams": 100
+      },
+      {
+        "name": "Tomato",
+        "quantity": "1, chopped",
+        "grams": 100
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "½, cubed",
+        "grams": 60
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Garam masala",
+        "quantity": "1 tsp",
+        "grams": 2.5
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Oil",
+        "quantity": "2 tsp",
+        "grams": 9
+      },
+      {
+        "name": "Rice, cooked",
+        "quantity": "1 cup",
+        "grams": 160
+      },
+      {
+        "name": "Ghee",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Cashews",
+        "quantity": "5",
+        "grams": 8
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Heat the oil and fry the onion and ginger-garlic until brown.",
+      "Add the tomato, spices and salt and cook until soft.",
+      "Add the capsicum and ¼ cup water and cook 3 minutes. Add the paneer for 2 minutes.",
+      "Fry the cashews in the ghee and toss with the hot rice.",
+      "Serve the curry with the ghee rice."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=9tXRGU4Bg4Y"
+    ],
+    "allergens": [
+      "Milk",
+      "Tree nuts"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R24A",
+    "title": "One-Pot Chicken Biryani",
+    "meal": "Lunch & mains",
+    "cuisine": "South Indian",
+    "diet": "Non-vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 40,
+    "waitingMin": 20,
+    "kcal": 674,
+    "protein": 44,
+    "ingredients": [
+      {
+        "name": "Chicken breast, boneless (raw)",
+        "quantity": "150g small pieces",
+        "grams": 150
+      },
+      {
+        "name": "Basmati rice, raw",
+        "quantity": "½ cup, soaked 20 min",
+        "grams": 95
+      },
+      {
+        "name": "Onion",
+        "quantity": "1, sliced",
+        "grams": 100
+      },
+      {
+        "name": "Curd",
+        "quantity": "2 tbsp",
+        "grams": 30
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Biryani masala",
+        "quantity": "1 tsp",
+        "grams": 2.5
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Mint leaves",
+        "quantity": "1 tbsp",
+        "grams": 3
+      },
+      {
+        "name": "Coriander leaves",
+        "quantity": "1 tbsp",
+        "grams": 3
+      },
+      {
+        "name": "Ghee",
+        "quantity": "2 tsp",
+        "grams": 9
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Heat the ghee in a cooker and fry the onion until deep brown.",
+      "Add the ginger-garlic, chicken, curd, spices and salt. Cook 5 minutes.",
+      "Add the drained rice, mint, coriander and ¾ cup water.",
+      "Cook for 2 whistles on medium. Rest 10 minutes without opening.",
+      "Check that no pink remains in the chicken, then fluff and serve."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=WCa-Jx890M0"
+    ],
+    "safety": "Use small boneless pieces. Marinate in the fridge. Cook until no pink remains (74°C inside).",
+    "allergens": [
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Pressure cooker"
+    ]
+  },
+  {
+    "id": "R24B",
+    "title": "One-Pot Paneer Biryani",
+    "meal": "Lunch & mains",
+    "cuisine": "South Indian",
+    "diet": "Vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 35,
+    "waitingMin": 20,
+    "kcal": 849,
+    "protein": 33,
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": "120g cubes",
+        "grams": 120
+      },
+      {
+        "name": "Basmati rice, raw",
+        "quantity": "½ cup, soaked 20 min",
+        "grams": 95
+      },
+      {
+        "name": "Onion",
+        "quantity": "1, sliced",
+        "grams": 100
+      },
+      {
+        "name": "Curd",
+        "quantity": "2 tbsp",
+        "grams": 30
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Biryani masala",
+        "quantity": "1 tsp",
+        "grams": 2.5
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Mint leaves",
+        "quantity": "1 tbsp",
+        "grams": 3
+      },
+      {
+        "name": "Coriander leaves",
+        "quantity": "1 tbsp",
+        "grams": 3
+      },
+      {
+        "name": "Ghee",
+        "quantity": "2 tsp",
+        "grams": 9
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Heat the ghee in a cooker and fry the onion until deep brown.",
+      "Add the ginger-garlic, curd, spices and salt. Cook 2 minutes, then gently mix in the paneer.",
+      "Add the drained rice, mint, coriander and ¾ cup water.",
+      "Cook for 2 whistles on medium. Rest 10 minutes without opening, then fluff and serve."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=Pbc56TniI78"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Pressure cooker"
+    ]
+  },
+  {
+    "id": "R25",
+    "title": "Bisi Bele Bath",
+    "meal": "Lunch & mains",
+    "cuisine": "Karnataka",
+    "diet": "Vegetarian",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 40,
+    "waitingMin": 0,
+    "kcal": 597,
+    "protein": 21,
+    "ingredients": [
+      {
+        "name": "Rice, raw",
+        "quantity": "¼ cup",
+        "grams": 50
+      },
+      {
+        "name": "Toor dal",
+        "quantity": "¼ cup",
+        "grams": 50
+      },
+      {
+        "name": "Carrot",
+        "quantity": "⅓ cup chopped",
+        "grams": 40
+      },
+      {
+        "name": "Beans",
+        "quantity": "⅓ cup chopped",
+        "grams": 35
+      },
+      {
+        "name": "Green peas",
+        "quantity": "⅓ cup",
+        "grams": 45
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Bisi bele bath powder",
+        "quantity": "1.5 tbsp",
+        "grams": 10
+      },
+      {
+        "name": "Tamarind paste",
+        "quantity": "1 tsp",
+        "grams": 6
+      },
+      {
+        "name": "Ghee",
+        "quantity": "2 tsp",
+        "grams": 9
+      },
+      {
+        "name": "Mustard seeds",
+        "quantity": "½ tsp",
+        "grams": 1.7
+      },
+      {
+        "name": "Curry leaves",
+        "quantity": "8",
+        "grams": 1
+      },
+      {
+        "name": "Cashews",
+        "quantity": "5",
+        "grams": 8
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Pressure-cook the rice, dal, vegetables, turmeric and 2 cups water for 4–5 whistles. Let the pressure drop on its own.",
+      "Stir in the powder, tamarind, salt and ½ cup hot water. Simmer 5 minutes.",
+      "Heat the ghee, fry the cashews, then pop the mustard seeds with the curry leaves.",
+      "Pour over and serve hot."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=Q_Myf4WgRIc"
+    ],
+    "makeItVegan": "Use oil instead of ghee",
+    "allergens": [
+      "Milk",
+      "Mustard",
+      "Tree nuts"
+    ],
+    "equipment": [
+      "Stove",
+      "Pressure cooker",
+      "Small pan"
+    ]
+  },
+  {
+    "id": "R26",
+    "title": "Paneer Butter Masala & Chapati",
+    "meal": "Lunch & mains",
+    "cuisine": "North Indian",
+    "diet": "Vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 30,
+    "waitingMin": 0,
+    "kcal": 826,
+    "protein": 36,
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": "120g cubes",
+        "grams": 120
+      },
+      {
+        "name": "Tomato",
+        "quantity": "2",
+        "grams": 200
+      },
+      {
+        "name": "Onion",
+        "quantity": "½",
+        "grams": 50
+      },
+      {
+        "name": "Cashews",
+        "quantity": "6",
+        "grams": 9
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Butter",
+        "quantity": "1 tbsp",
+        "grams": 14
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Garam masala",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Kasuri methi",
+        "quantity": "½ tsp",
+        "grams": 0.5
+      },
+      {
+        "name": "Milk, toned",
+        "quantity": "2 tbsp",
+        "grams": 30
+      },
+      {
+        "name": "Chapati / phulka",
+        "quantity": "2",
+        "grams": 80
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Cook the onion, tomatoes and cashews in half the butter until soft. Cool, then blend smooth.",
+      "Heat the remaining butter and fry the ginger-garlic and spices for 30 seconds.",
+      "Add the paste, salt and ¼ cup water. Simmer 5 minutes.",
+      "Add the paneer, milk and crushed kasuri methi for 2 minutes.",
+      "Serve with chapatis."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=U1LVDFwi8qI"
+    ],
+    "safety": "Let the mix cool before blending, as hot steam can blow the lid off.",
+    "allergens": [
+      "Gluten",
+      "Milk",
+      "Tree nuts"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan",
+      "Mixer"
+    ]
+  },
+  {
+    "id": "R32",
+    "title": "Mangalorean Fish Curry & Rice (seer fish)",
+    "meal": "Lunch & mains",
+    "cuisine": "Mangalorean",
+    "diet": "Non-vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 2,
+    "activeMin": 35,
+    "waitingMin": 0,
+    "kcal": 554,
+    "protein": 38,
+    "ingredients": [
+      {
+        "name": "Seer fish / anjal (raw)",
+        "quantity": "300g slices",
+        "grams": 300
+      },
+      {
+        "name": "Fresh coconut, grated",
+        "quantity": "½ cup grated",
+        "grams": 40
+      },
+      {
+        "name": "Dried red chili",
+        "quantity": "5",
+        "grams": 5
+      },
+      {
+        "name": "Coriander powder",
+        "quantity": "1 tbsp",
+        "grams": 6
+      },
+      {
+        "name": "Cumin seeds",
+        "quantity": "½ tsp",
+        "grams": 1
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Garlic",
+        "quantity": "4",
+        "grams": 12
+      },
+      {
+        "name": "Tamarind paste",
+        "quantity": "2 tsp",
+        "grams": 12
+      },
+      {
+        "name": "Onion",
+        "quantity": "1, sliced",
+        "grams": 100
+      },
+      {
+        "name": "Curry leaves",
+        "quantity": "8",
+        "grams": 1
+      },
+      {
+        "name": "Oil",
+        "quantity": "2 tsp",
+        "grams": 9
+      },
+      {
+        "name": "Rice, cooked",
+        "quantity": "2 cups",
+        "grams": 320
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Blend the coconut, red chilies, coriander powder, cumin, turmeric, garlic, tamarind and ½ cup water until smooth.",
+      "Heat the oil and fry the onion and curry leaves until soft.",
+      "Add the paste, salt and 1 cup water. Simmer 7–8 minutes.",
+      "Slide in the fish and simmer 6–8 minutes until it flakes. Swirl the pan instead of stirring.",
+      "Serve over rice."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=JfE4iO_d7dk"
+    ],
+    "safety": "Buy fresh, refrigerate at once and cook the same day. Cook until the flesh is opaque and flakes easily. Watch for bones.",
+    "allergens": [
+      "Coconut",
+      "Fish"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan",
+      "Mixer"
+    ]
+  },
+  {
+    "id": "R33",
+    "title": "Kerala Sardine Curry & Rice (mathi)",
+    "meal": "Lunch & mains",
+    "cuisine": "Kerala",
+    "diet": "Non-vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 2,
+    "activeMin": 35,
+    "waitingMin": 0,
+    "kcal": 588,
+    "protein": 36,
+    "ingredients": [
+      {
+        "name": "Sardine / mathi (raw, cleaned)",
+        "quantity": "300g, cleaned",
+        "grams": 300
+      },
+      {
+        "name": "Onion",
+        "quantity": "1, sliced",
+        "grams": 100
+      },
+      {
+        "name": "Tomato",
+        "quantity": "1, chopped",
+        "grams": 100
+      },
+      {
+        "name": "Garlic",
+        "quantity": "1 tbsp chopped",
+        "grams": 10
+      },
+      {
+        "name": "Ginger",
+        "quantity": "½ inch, chopped",
+        "grams": 4
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "2 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Tamarind paste",
+        "quantity": "1 tbsp",
+        "grams": 18
+      },
+      {
+        "name": "Mustard seeds",
+        "quantity": "½ tsp",
+        "grams": 1.7
+      },
+      {
+        "name": "Curry leaves",
+        "quantity": "10",
+        "grams": 1.5
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tbsp",
+        "grams": 13.5
+      },
+      {
+        "name": "Rice, cooked",
+        "quantity": "2 cups",
+        "grams": 320
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Heat the oil and pop the mustard seeds. Fry the onion, ginger, garlic and curry leaves until soft.",
+      "Lower the heat and stir in the chili powder and turmeric for 30 seconds.",
+      "Add the tomato, tamarind, salt and 1.25 cups water. Boil 5 minutes.",
+      "Add the sardines, cover, and simmer 8–10 minutes until they flake. Do not stir hard.",
+      "Rest 10 minutes and serve over rice."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=B-1u9EVdNG8"
+    ],
+    "safety": "Buy fresh, refrigerate at once and cook the same day. Cook until the flesh is opaque and flakes easily. Watch for bones.",
+    "allergens": [
+      "Fish",
+      "Mustard"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan with lid"
+    ]
+  },
+  {
+    "id": "R36",
+    "title": "Spicy Soya & Chole Stir-Fry",
+    "meal": "Lunch & mains",
+    "cuisine": "North Indian",
+    "diet": "Vegan",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 18,
+    "waitingMin": 0,
+    "kcal": 291,
+    "protein": 17,
+    "ingredients": [
+      {
+        "name": "Chickpeas, boiled",
+        "quantity": "½ cup, boiled or canned",
+        "grams": 80
+      },
+      {
+        "name": "Soya chunks, dry",
+        "quantity": "¼ cup after soaking",
+        "grams": 15
+      },
+      {
+        "name": "Onion",
+        "quantity": "1, sliced",
+        "grams": 100
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "½, sliced",
+        "grams": 50
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Chole masala",
+        "quantity": "1 tsp",
+        "grams": 2.5
+      },
+      {
+        "name": "Chaat masala",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Lemon juice",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Soak the soya in hot salted water for 5 minutes, then squeeze dry. Drain the chickpeas.",
+      "Heat the oil and fry the onion, capsicum and ginger-garlic for 2 minutes.",
+      "Add the chickpeas, soya, chole masala and salt. Roast on medium-high for 4–5 minutes until browned.",
+      "Finish with the chaat masala and lemon juice."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=uSpDtavCTqg"
+    ],
+    "safety": "Use canned chickpeas, or soak dry ones overnight and pressure-cook until soft.",
+    "allergens": [
+      "Soy"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R38A",
+    "title": "Mangalore-Style Chicken Sukka",
+    "meal": "Lunch & mains",
+    "cuisine": "Mangalorean",
+    "diet": "Non-vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 35,
+    "waitingMin": 0,
+    "kcal": 481,
+    "protein": 44,
+    "ingredients": [
+      {
+        "name": "Chicken breast, boneless (raw)",
+        "quantity": "180g small pieces",
+        "grams": 180
+      },
+      {
+        "name": "Fresh coconut, grated",
+        "quantity": "½ cup grated",
+        "grams": 40
+      },
+      {
+        "name": "Onion",
+        "quantity": "1, sliced",
+        "grams": 100
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Coriander powder",
+        "quantity": "1 tsp",
+        "grams": 2
+      },
+      {
+        "name": "Cumin powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Curry leaves",
+        "quantity": "8",
+        "grams": 1
+      },
+      {
+        "name": "Coconut oil",
+        "quantity": "1.5 tsp",
+        "grams": 7
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Heat the coconut oil and fry the onion, curry leaves and ginger-garlic until golden.",
+      "Add the chicken, spices and salt and stir 2 minutes.",
+      "Add 2–3 tbsp water, cover, and cook 12 minutes until cooked through.",
+      "Add the coconut and roast uncovered for 3 minutes until dry and aromatic."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=4zvAHb3nqZc"
+    ],
+    "safety": "Use small boneless pieces. Marinate in the fridge. Cook until no pink remains (74°C inside).",
+    "allergens": [
+      "Coconut"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan with lid"
+    ]
+  },
+  {
+    "id": "R38B",
+    "title": "Mangalore-Style Paneer Sukka",
+    "meal": "Lunch & mains",
+    "cuisine": "Mangalorean",
+    "diet": "Vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 27,
+    "waitingMin": 0,
+    "kcal": 709,
+    "protein": 31,
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": "150g cubes",
+        "grams": 150
+      },
+      {
+        "name": "Fresh coconut, grated",
+        "quantity": "½ cup grated",
+        "grams": 40
+      },
+      {
+        "name": "Onion",
+        "quantity": "1, sliced",
+        "grams": 100
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Coriander powder",
+        "quantity": "1 tsp",
+        "grams": 2
+      },
+      {
+        "name": "Cumin powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Curry leaves",
+        "quantity": "8",
+        "grams": 1
+      },
+      {
+        "name": "Coconut oil",
+        "quantity": "1.5 tsp",
+        "grams": 7
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Heat the coconut oil and fry the onion, curry leaves and ginger-garlic until golden.",
+      "Add the spices, salt and 2–3 tbsp water and stir 1 minute.",
+      "Add the paneer, cover, and cook 4 minutes.",
+      "Add the coconut and roast uncovered for 3 minutes until dry and aromatic."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=jAcHGfcToTk"
+    ],
+    "makeItVegan": "Use tofu for paneer",
+    "allergens": [
+      "Coconut",
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan with lid"
+    ]
+  },
+  {
+    "id": "R39",
+    "title": "Hung Curd Chicken Salad",
+    "meal": "Lunch & mains",
+    "cuisine": "Continental",
+    "diet": "Non-vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 10,
+    "waitingMin": 0,
+    "kcal": 382,
+    "protein": 52,
+    "ingredients": [
+      {
+        "name": "Chicken breast, cooked",
+        "quantity": "150g, boiled or pan-seared, shredded",
+        "grams": 150
+      },
+      {
+        "name": "Hung curd / Greek yogurt",
+        "quantity": "3 tbsp",
+        "grams": 45
+      },
+      {
+        "name": "Lemon juice",
+        "quantity": "½ tsp",
+        "grams": 2.5
+      },
+      {
+        "name": "Black pepper",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Cucumber",
+        "quantity": "2 tbsp diced",
+        "grams": 20
+      },
+      {
+        "name": "Apple",
+        "quantity": "2 tbsp diced",
+        "grams": 20
+      },
+      {
+        "name": "Walnuts",
+        "quantity": "5 halves, chopped",
+        "grams": 10
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Whisk the hung curd, lemon juice, salt and pepper until creamy.",
+      "Fold in the chicken, cucumber, apple and walnuts.",
+      "Eat as it is, or stuff into multigrain bread."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=2Q9L3Sh2FQc"
+    ],
+    "safety": "Cook the chicken until no pink remains, cool it quickly and keep it in the fridge. Eat the salad the same day.",
+    "allergens": [
+      "Milk",
+      "Tree nuts"
+    ],
+    "equipment": [
+      "Bowl"
+    ]
+  },
+  {
+    "id": "R40A",
+    "title": "Quick Tuna Mayo Melt",
+    "meal": "Lunch & mains",
+    "cuisine": "Continental",
+    "diet": "Non-vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 12,
+    "waitingMin": 0,
+    "kcal": 538,
+    "protein": 41,
+    "ingredients": [
+      {
+        "name": "Tuna, canned in water (drained)",
+        "quantity": "1 can, drained",
+        "grams": 120
+      },
+      {
+        "name": "Mayonnaise",
+        "quantity": "1.5 tbsp",
+        "grams": 21
+      },
+      {
+        "name": "Onion",
+        "quantity": "1 tbsp chopped",
+        "grams": 10
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "1 tbsp chopped",
+        "grams": 10
+      },
+      {
+        "name": "Black pepper",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Multigrain bread",
+        "quantity": "2 slices",
+        "grams": 60
+      },
+      {
+        "name": "Cheese",
+        "quantity": "1 slice",
+        "grams": 20
+      },
+      {
+        "name": "Butter",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Salt",
+        "quantity": "a pinch",
+        "grams": 0.5
+      }
+    ],
+    "steps": [
+      "Mix the drained tuna with the mayonnaise, onion, capsicum, pepper and a pinch of salt.",
+      "Pile onto one slice of bread, add the cheese and close with the other slice.",
+      "Melt the butter on a low-heat tawa and add the sandwich. Cover and cook 3 minutes.",
+      "Flip and cook 2–3 minutes more until golden and the cheese melts."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=7NTJivv2MV0"
+    ],
+    "safety": "Put leftover tuna in a closed box in the fridge, not in the open can.",
+    "allergens": [
+      "Egg",
+      "Fish",
+      "Gluten",
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Tawa with lid",
+      "Can opener"
+    ]
+  },
+  {
+    "id": "R40B",
+    "title": "Quick Chicken Mayo Melt",
+    "meal": "Lunch & mains",
+    "cuisine": "Continental",
+    "diet": "Non-vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 12,
+    "waitingMin": 0,
+    "kcal": 597,
+    "protein": 48,
+    "ingredients": [
+      {
+        "name": "Chicken breast, cooked",
+        "quantity": "120g shredded",
+        "grams": 120
+      },
+      {
+        "name": "Mayonnaise",
+        "quantity": "1.5 tbsp",
+        "grams": 21
+      },
+      {
+        "name": "Onion",
+        "quantity": "1 tbsp chopped",
+        "grams": 10
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "1 tbsp chopped",
+        "grams": 10
+      },
+      {
+        "name": "Black pepper",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Multigrain bread",
+        "quantity": "2 slices",
+        "grams": 60
+      },
+      {
+        "name": "Cheese",
+        "quantity": "1 slice",
+        "grams": 20
+      },
+      {
+        "name": "Butter",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Salt",
+        "quantity": "a pinch",
+        "grams": 0.5
+      }
+    ],
+    "steps": [
+      "Mix the chicken with the mayonnaise, onion, capsicum, pepper and a pinch of salt.",
+      "Pile onto one slice of bread, add the cheese and close with the other slice.",
+      "Melt the butter on a low-heat tawa and add the sandwich. Cover and cook 3 minutes.",
+      "Flip and cook 2–3 minutes more until golden and the cheese melts."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=_bWE_d5f59I"
+    ],
+    "safety": "Use chicken that is already fully cooked and has been kept in the fridge.",
+    "allergens": [
+      "Egg",
+      "Gluten",
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Tawa with lid"
+    ]
+  },
+  {
+    "id": "R41",
+    "title": "Vangi Bath (brinjal rice)",
+    "meal": "Lunch & mains",
+    "cuisine": "Karnataka",
+    "diet": "Vegan",
+    "tags": [
+      "High fibre"
+    ],
+    "serves": 1,
+    "activeMin": 22,
+    "waitingMin": 0,
+    "kcal": 424,
+    "protein": 10,
+    "ingredients": [
+      {
+        "name": "Rice, cooked",
+        "quantity": "1 cup",
+        "grams": 160
+      },
+      {
+        "name": "Brinjal",
+        "quantity": "1 cup diced",
+        "grams": 80
+      },
+      {
+        "name": "Onion",
+        "quantity": "1, sliced",
+        "grams": 100
+      },
+      {
+        "name": "Vangi bath powder",
+        "quantity": "1.5 tbsp",
+        "grams": 10
+      },
+      {
+        "name": "Mustard seeds",
+        "quantity": "½ tsp",
+        "grams": 1.7
+      },
+      {
+        "name": "Chana dal",
+        "quantity": "½ tsp",
+        "grams": 2
+      },
+      {
+        "name": "Peanuts",
+        "quantity": "6",
+        "grams": 5
+      },
+      {
+        "name": "Curry leaves",
+        "quantity": "8",
+        "grams": 1
+      },
+      {
+        "name": "Tamarind paste",
+        "quantity": "1 tsp",
+        "grams": 6
+      },
+      {
+        "name": "Oil",
+        "quantity": "1.5 tsp",
+        "grams": 7
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Heat the oil and fry the chana dal and peanuts until golden. Add the mustard seeds and curry leaves and let them pop.",
+      "Add the onion and cook until soft.",
+      "Add the brinjal, salt and a splash of water. Cover and cook 5–6 minutes until soft.",
+      "Stir in the tamarind and vangi bath powder for 1 minute.",
+      "Fold in the rice and heat until steaming."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=3lBbTawZZJk"
+    ],
+    "safety": "If the rice is leftover, use rice refrigerated soon after cooking, within a day.",
+    "allergens": [
+      "Mustard",
+      "Peanut"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan with lid"
+    ]
+  },
+  {
+    "id": "R42",
+    "title": "Mixed Sprouts & Methi Pulao",
+    "meal": "Lunch & mains",
+    "cuisine": "Indian",
+    "diet": "Vegetarian",
+    "tags": [
+      "High fibre"
+    ],
+    "serves": 1,
+    "activeMin": 30,
+    "waitingMin": 15,
+    "kcal": 494,
+    "protein": 14,
+    "ingredients": [
+      {
+        "name": "Mixed sprouts",
+        "quantity": "½ cup (moong, moth, kala chana)",
+        "grams": 55
+      },
+      {
+        "name": "Methi leaves",
+        "quantity": "½ cup chopped",
+        "grams": 25
+      },
+      {
+        "name": "Basmati rice, raw",
+        "quantity": "½ cup, soaked 15 min",
+        "grams": 95
+      },
+      {
+        "name": "Onion",
+        "quantity": "1, sliced",
+        "grams": 100
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Cumin seeds",
+        "quantity": "½ tsp",
+        "grams": 1
+      },
+      {
+        "name": "Garam masala",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Ghee",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Heat the ghee in a cooker and fry the cumin, onion and ginger-garlic until golden.",
+      "Add the methi and cook 1 minute until it wilts.",
+      "Add the sprouts, drained rice, spices, salt and 1.25 cups water.",
+      "Cook for 2 whistles on medium. Let the pressure drop on its own, then fluff."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=p4P5byyKv80"
+    ],
+    "makeItVegan": "Use oil instead of ghee",
+    "allergens": [
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Pressure cooker"
+    ]
+  },
+  {
+    "id": "R43",
+    "title": "Masala Jowar Bhakri / Rotti (makes 3)",
+    "meal": "Lunch & mains",
+    "cuisine": "North Karnataka",
+    "diet": "Vegan",
+    "tags": [
+      "High fibre"
+    ],
+    "serves": 1,
+    "activeMin": 30,
+    "waitingMin": 0,
+    "kcal": 478,
+    "protein": 13,
+    "ingredients": [
+      {
+        "name": "Jowar flour",
+        "quantity": "1 cup",
+        "grams": 120
+      },
+      {
+        "name": "Onion",
+        "quantity": "3 tbsp finely chopped",
+        "grams": 30
+      },
+      {
+        "name": "Coriander leaves",
+        "quantity": "1 tbsp chopped",
+        "grams": 3
+      },
+      {
+        "name": "Green chili",
+        "quantity": "1, minced",
+        "grams": 4
+      },
+      {
+        "name": "Cumin seeds",
+        "quantity": "½ tsp",
+        "grams": 1
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Mix the jowar flour, cumin and salt. Pour in ¾ cup boiling water, stir with a spoon and cover for 5 minutes.",
+      "Add the onion, chili and coriander and knead into a smooth dough while warm.",
+      "Divide into 3 balls. Pat each into a disc with wet fingers.",
+      "Roast on a hot tawa with a little oil until brown spots appear on both sides.",
+      "Serve with curd, chutney or a curry (not counted in the calories)."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=BLT0hzwArcM"
+    ],
+    "safety": "The dough is very hot at first. Let it cool before you knead.",
+    "allergens": [],
+    "equipment": [
+      "Stove",
+      "Tawa"
+    ]
+  },
+  {
+    "id": "R46",
+    "title": "Whole-Wheat Veg & Bean Burrito",
+    "meal": "Lunch & mains",
+    "cuisine": "Mexican-style",
+    "diet": "Vegetarian",
+    "tags": [
+      "High fibre"
+    ],
+    "serves": 1,
+    "activeMin": 17,
+    "waitingMin": 0,
+    "kcal": 366,
+    "protein": 18,
+    "ingredients": [
+      {
+        "name": "Chapati / phulka",
+        "quantity": "1 large",
+        "grams": 60
+      },
+      {
+        "name": "Rajma, boiled",
+        "quantity": "½ cup, mashed",
+        "grams": 90
+      },
+      {
+        "name": "Cumin powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Tomato",
+        "quantity": "2 tbsp diced",
+        "grams": 25
+      },
+      {
+        "name": "Onion",
+        "quantity": "1 tbsp diced",
+        "grams": 10
+      },
+      {
+        "name": "Sweet corn, boiled",
+        "quantity": "1 tbsp",
+        "grams": 12
+      },
+      {
+        "name": "Cheese",
+        "quantity": "2 tbsp grated",
+        "grams": 15
+      },
+      {
+        "name": "Green chutney",
+        "quantity": "1 tbsp",
+        "grams": 15
+      },
+      {
+        "name": "Salt",
+        "quantity": "a pinch",
+        "grams": 0.5
+      }
+    ],
+    "steps": [
+      "Warm the mashed rajma in a small pan with the cumin, chili powder, salt and a splash of water.",
+      "Spread it down the centre of the warm chapati. Add the vegetables, chutney and cheese.",
+      "Fold in the sides and roll tightly.",
+      "Toast on a dry tawa for 1 minute per side."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=tTx3GmqQzpg"
+    ],
+    "safety": "Use canned rajma, or soak dry rajma overnight, discard the water and pressure-cook until soft.",
+    "makeItVegan": "Leave out the cheese",
+    "allergens": [
+      "Gluten",
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Tawa",
+      "Small pan"
+    ]
+  },
+  {
+    "id": "R47",
+    "title": "Coconut Milk Pulao (Thengai Paal Sadam)",
+    "meal": "Lunch & mains",
+    "cuisine": "Tamil Nadu",
+    "diet": "Vegetarian",
+    "tags": [
+      "Healthy fats & energy"
+    ],
+    "serves": 1,
+    "activeMin": 30,
+    "waitingMin": 20,
+    "kcal": 731,
+    "protein": 14,
+    "ingredients": [
+      {
+        "name": "Basmati rice, raw",
+        "quantity": "½ cup, soaked 20 min",
+        "grams": 95
+      },
+      {
+        "name": "Coconut milk",
+        "quantity": "½ cup thick",
+        "grams": 120
+      },
+      {
+        "name": "Green peas",
+        "quantity": "2 tbsp",
+        "grams": 20
+      },
+      {
+        "name": "Carrot",
+        "quantity": "2 tbsp diced",
+        "grams": 15
+      },
+      {
+        "name": "Onion",
+        "quantity": "1, sliced",
+        "grams": 100
+      },
+      {
+        "name": "Green chili",
+        "quantity": "1, slit",
+        "grams": 4
+      },
+      {
+        "name": "Ginger",
+        "quantity": "½ inch",
+        "grams": 4
+      },
+      {
+        "name": "Bay leaf",
+        "quantity": "1",
+        "grams": 0.3
+      },
+      {
+        "name": "Cloves",
+        "quantity": "2",
+        "grams": 0.2
+      },
+      {
+        "name": "Cashews",
+        "quantity": "5",
+        "grams": 8
+      },
+      {
+        "name": "Ghee",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Heat the ghee in a cooker and fry the cashews, bay leaf and cloves until golden.",
+      "Add the onion, ginger and chili and cook until soft.",
+      "Add the vegetables, drained rice, coconut milk, ½ cup water and salt.",
+      "Cook for 2 whistles on medium. Let the pressure drop on its own, then fluff."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=SI1D5zL-yaA"
+    ],
+    "makeItVegan": "Use oil instead of ghee",
+    "allergens": [
+      "Coconut",
+      "Milk",
+      "Tree nuts"
+    ],
+    "equipment": [
+      "Stove",
+      "Pressure cooker"
+    ]
+  },
+  {
+    "id": "R15",
+    "title": "Quick 2-Egg Curry & Phulkas",
+    "meal": "Dinner",
+    "cuisine": "Indian",
+    "diet": "Eggetarian",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 35,
+    "waitingMin": 0,
+    "kcal": 493,
+    "protein": 23,
+    "ingredients": [
+      {
+        "name": "Egg",
+        "quantity": "2",
+        "grams": 100
+      },
+      {
+        "name": "Onion",
+        "quantity": "1, chopped",
+        "grams": 100
+      },
+      {
+        "name": "Tomato",
+        "quantity": "1, chopped",
+        "grams": 100
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Cumin seeds",
+        "quantity": "½ tsp",
+        "grams": 1
+      },
+      {
+        "name": "Coriander powder",
+        "quantity": "1 tsp",
+        "grams": 2
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Garam masala",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Chapati / phulka",
+        "quantity": "2",
+        "grams": 80
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Boil the eggs for 10 minutes, peel, and slit them lightly.",
+      "Heat the oil and fry the cumin, onion and ginger-garlic until brown.",
+      "Add the tomato and spices and cook until soft.",
+      "Add ½ cup water and salt and boil 5 minutes. Add the eggs for 2 minutes.",
+      "Serve with phulkas."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=GauDTxcl1t0"
+    ],
+    "allergens": [
+      "Egg",
+      "Gluten"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan",
+      "Pot"
+    ]
+  },
+  {
+    "id": "R16",
+    "title": "Yellow Dal Tadka, Bhindi Fry & Phulkas",
+    "meal": "Dinner",
+    "cuisine": "North Indian",
+    "diet": "Vegetarian",
+    "tags": [],
+    "serves": 2,
+    "activeMin": 45,
+    "waitingMin": 0,
+    "kcal": 534,
+    "protein": 22,
+    "ingredients": [
+      {
+        "name": "Toor dal",
+        "quantity": "½ cup",
+        "grams": 100
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Ghee",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Cumin seeds",
+        "quantity": "½ tsp",
+        "grams": 1
+      },
+      {
+        "name": "Garlic",
+        "quantity": "3, chopped",
+        "grams": 9
+      },
+      {
+        "name": "Dried red chili",
+        "quantity": "1",
+        "grams": 1
+      },
+      {
+        "name": "Okra / bhindi",
+        "quantity": "250g, dried well and chopped",
+        "grams": 250
+      },
+      {
+        "name": "Onion",
+        "quantity": "1 small, sliced",
+        "grams": 70
+      },
+      {
+        "name": "Coriander powder",
+        "quantity": "1 tsp",
+        "grams": 2
+      },
+      {
+        "name": "Amchur",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Oil",
+        "quantity": "2 tsp",
+        "grams": 9
+      },
+      {
+        "name": "Chapati / phulka",
+        "quantity": "4",
+        "grams": 160
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Pressure-cook the dal with half the turmeric and 2 cups water for 3–4 whistles. Mash with salt.",
+      "Heat the ghee, fry the cumin, garlic and red chili until golden, and pour over the dal.",
+      "In a pan, heat the oil and fry the okra uncovered on medium-high for 6 minutes.",
+      "Add the onion, remaining turmeric, coriander powder, amchur and salt. Cook 4–5 minutes more.",
+      "Serve with 2 phulkas per person."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=Xu57NbdOJjw",
+      "https://www.youtube.com/watch?v=-rFz5I1Ve_w"
+    ],
+    "makeItVegan": "Use oil instead of ghee",
+    "allergens": [
+      "Gluten",
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Pressure cooker",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R17A",
+    "title": "Garlic-Soy Chicken Stir-Fry",
+    "meal": "Dinner",
+    "cuisine": "Chinese-style",
+    "diet": "Non-vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 20,
+    "waitingMin": 0,
+    "kcal": 293,
+    "protein": 38,
+    "ingredients": [
+      {
+        "name": "Chicken breast, boneless (raw)",
+        "quantity": "150g thin strips",
+        "grams": 150
+      },
+      {
+        "name": "Broccoli",
+        "quantity": "½ cup",
+        "grams": 50
+      },
+      {
+        "name": "Carrot",
+        "quantity": "½ cup sliced",
+        "grams": 60
+      },
+      {
+        "name": "Garlic",
+        "quantity": "3, chopped",
+        "grams": 9
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": "1 tbsp",
+        "grams": 16
+      },
+      {
+        "name": "Chili sauce",
+        "quantity": "1 tsp",
+        "grams": 6
+      },
+      {
+        "name": "Black pepper",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      }
+    ],
+    "steps": [
+      "Heat half the oil on high and fry the chicken 5–6 minutes until browned and cooked through. Set aside.",
+      "Add the remaining oil and stir-fry the garlic, broccoli and carrot for 3 minutes.",
+      "Return the chicken with the soy sauce, chili sauce and pepper and toss 1 minute.",
+      "Taste before adding any salt, as soy sauce is already salty."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=GrXrTY351Tc"
+    ],
+    "safety": "Use small boneless pieces. Marinate in the fridge. Cook until no pink remains (74°C inside).",
+    "allergens": [
+      "Gluten",
+      "Soy"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan or wok"
+    ]
+  },
+  {
+    "id": "R17B",
+    "title": "Garlic-Soy Tofu Stir-Fry",
+    "meal": "Dinner",
+    "cuisine": "Chinese-style",
+    "diet": "Vegan",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 20,
+    "waitingMin": 0,
+    "kcal": 293,
+    "protein": 24,
+    "ingredients": [
+      {
+        "name": "Tofu, firm",
+        "quantity": "150g",
+        "grams": 150
+      },
+      {
+        "name": "Broccoli",
+        "quantity": "½ cup",
+        "grams": 50
+      },
+      {
+        "name": "Carrot",
+        "quantity": "½ cup sliced",
+        "grams": 60
+      },
+      {
+        "name": "Garlic",
+        "quantity": "3, chopped",
+        "grams": 9
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": "1 tbsp",
+        "grams": 16
+      },
+      {
+        "name": "Chili sauce",
+        "quantity": "1 tsp",
+        "grams": 6
+      },
+      {
+        "name": "Black pepper",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      }
+    ],
+    "steps": [
+      "Pat the tofu dry. Heat half the oil on high and fry the tofu 5 minutes until browned. Set aside.",
+      "Add the remaining oil and stir-fry the garlic, broccoli and carrot for 3 minutes.",
+      "Return the tofu with the soy sauce, chili sauce and pepper and toss 1 minute.",
+      "Taste before adding any salt, as soy sauce is already salty."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=AQ1aJ1lHmMk"
+    ],
+    "allergens": [
+      "Gluten",
+      "Soy"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan or wok"
+    ]
+  },
+  {
+    "id": "R18",
+    "title": "One-Pot Dal Khichdi Tadka",
+    "meal": "Dinner",
+    "cuisine": "Indian",
+    "diet": "Vegetarian",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 30,
+    "waitingMin": 0,
+    "kcal": 414,
+    "protein": 17,
+    "ingredients": [
+      {
+        "name": "Rice, raw",
+        "quantity": "¼ cup",
+        "grams": 50
+      },
+      {
+        "name": "Yellow moong dal",
+        "quantity": "¼ cup",
+        "grams": 50
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Ghee",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Cumin seeds",
+        "quantity": "½ tsp",
+        "grams": 1
+      },
+      {
+        "name": "Garlic",
+        "quantity": "3, sliced",
+        "grams": 9
+      },
+      {
+        "name": "Dried red chili",
+        "quantity": "1",
+        "grams": 1
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Rinse the rice and dal. Pressure-cook with the turmeric, salt and 2 cups water for 4 whistles.",
+      "Let the pressure drop on its own, then mash. Add hot water if it is too thick.",
+      "Heat the ghee and fry the cumin, garlic and red chili until golden.",
+      "Switch off, stir in the chili powder, and pour over the khichdi."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=XTogAMIo1Q0"
+    ],
+    "makeItVegan": "Use oil instead of ghee",
+    "allergens": [
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Pressure cooker",
+      "Small pan"
+    ]
+  },
+  {
+    "id": "R19A",
+    "title": "Chicken Tikka Salad",
+    "meal": "Dinner",
+    "cuisine": "Indian",
+    "diet": "Non-vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 20,
+    "waitingMin": 20,
+    "kcal": 336,
+    "protein": 39,
+    "ingredients": [
+      {
+        "name": "Chicken breast, boneless (raw)",
+        "quantity": "150g small pieces",
+        "grams": 150
+      },
+      {
+        "name": "Curd",
+        "quantity": "3 tbsp",
+        "grams": 45
+      },
+      {
+        "name": "Garam masala",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Lemon juice",
+        "quantity": "1 tbsp",
+        "grams": 15
+      },
+      {
+        "name": "Cucumber",
+        "quantity": "½ cup chopped",
+        "grams": 60
+      },
+      {
+        "name": "Tomato",
+        "quantity": "½ cup chopped",
+        "grams": 75
+      },
+      {
+        "name": "Onion",
+        "quantity": "¼ cup chopped",
+        "grams": 40
+      },
+      {
+        "name": "Sweet corn, boiled",
+        "quantity": "¼ cup",
+        "grams": 40
+      },
+      {
+        "name": "Mint leaves",
+        "quantity": "1 tbsp chopped",
+        "grams": 3
+      },
+      {
+        "name": "Chaat masala",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Marinate the chicken in 1 tbsp curd, garam masala, half the lemon juice and salt. Rest 20 minutes in the fridge.",
+      "Mix the remaining curd with the mint and a pinch of salt for the dressing.",
+      "Heat the oil on a tawa and roast the chicken 7–8 minutes until charred and cooked through.",
+      "Toss with the vegetables, corn, chaat masala, remaining lemon juice and dressing."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=_uyQaBEKc2E"
+    ],
+    "safety": "Use small boneless pieces. Marinate in the fridge. Cook until no pink remains (74°C inside).",
+    "allergens": [
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Tawa"
+    ]
+  },
+  {
+    "id": "R19B",
+    "title": "Paneer Tikka Salad",
+    "meal": "Dinner",
+    "cuisine": "Indian",
+    "diet": "Vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 16,
+    "waitingMin": 20,
+    "kcal": 600,
+    "protein": 33,
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": "150g cubes",
+        "grams": 150
+      },
+      {
+        "name": "Curd",
+        "quantity": "3 tbsp",
+        "grams": 45
+      },
+      {
+        "name": "Garam masala",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Lemon juice",
+        "quantity": "1 tbsp",
+        "grams": 15
+      },
+      {
+        "name": "Cucumber",
+        "quantity": "½ cup chopped",
+        "grams": 60
+      },
+      {
+        "name": "Tomato",
+        "quantity": "½ cup chopped",
+        "grams": 75
+      },
+      {
+        "name": "Onion",
+        "quantity": "¼ cup chopped",
+        "grams": 40
+      },
+      {
+        "name": "Sweet corn, boiled",
+        "quantity": "¼ cup",
+        "grams": 40
+      },
+      {
+        "name": "Mint leaves",
+        "quantity": "1 tbsp chopped",
+        "grams": 3
+      },
+      {
+        "name": "Chaat masala",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Marinate the paneer in 1 tbsp curd, garam masala, half the lemon juice and salt. Rest 20 minutes in the fridge.",
+      "Mix the remaining curd with the mint and a pinch of salt for the dressing.",
+      "Heat the oil on a tawa and roast the paneer 5–6 minutes until charred.",
+      "Toss with the vegetables, corn, chaat masala, remaining lemon juice and dressing."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=DFhgUY0omok"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Tawa"
+    ]
+  },
+  {
+    "id": "R20A",
+    "title": "One-Pot Chicken Clear Soup",
+    "meal": "Dinner",
+    "cuisine": "Chinese-style",
+    "diet": "Non-vegetarian",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 25,
+    "waitingMin": 0,
+    "kcal": 175,
+    "protein": 25,
+    "ingredients": [
+      {
+        "name": "Chicken breast, boneless (raw)",
+        "quantity": "100g small pieces",
+        "grams": 100
+      },
+      {
+        "name": "Cabbage",
+        "quantity": "¼ cup finely chopped",
+        "grams": 25
+      },
+      {
+        "name": "Carrot",
+        "quantity": "¼ cup finely chopped",
+        "grams": 30
+      },
+      {
+        "name": "Beans",
+        "quantity": "¼ cup finely chopped",
+        "grams": 25
+      },
+      {
+        "name": "Garlic",
+        "quantity": "2, crushed",
+        "grams": 6
+      },
+      {
+        "name": "Ginger",
+        "quantity": "½ inch, grated",
+        "grams": 4
+      },
+      {
+        "name": "Black pepper",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Cornflour",
+        "quantity": "1 tsp",
+        "grams": 3
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Boil 2.5 cups water with the ginger, garlic, chicken and salt for 6 minutes.",
+      "Add the vegetables and boil 4–5 minutes until the chicken is cooked through.",
+      "Mix the cornflour in 2 tbsp water. Stir it in with the soy sauce and pepper.",
+      "Boil 2 more minutes until slightly thick."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=VtkptGa3Y1Y"
+    ],
+    "safety": "Use small boneless pieces. Marinate in the fridge. Cook until no pink remains (74°C inside).",
+    "allergens": [
+      "Gluten",
+      "Soy"
+    ],
+    "equipment": [
+      "Stove",
+      "Pot"
+    ]
+  },
+  {
+    "id": "R20B",
+    "title": "One-Pot Tofu Clear Soup",
+    "meal": "Dinner",
+    "cuisine": "Chinese-style",
+    "diet": "Vegan",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 20,
+    "waitingMin": 0,
+    "kcal": 175,
+    "protein": 15,
+    "ingredients": [
+      {
+        "name": "Tofu, firm",
+        "quantity": "100g cubes",
+        "grams": 100
+      },
+      {
+        "name": "Cabbage",
+        "quantity": "¼ cup finely chopped",
+        "grams": 25
+      },
+      {
+        "name": "Carrot",
+        "quantity": "¼ cup finely chopped",
+        "grams": 30
+      },
+      {
+        "name": "Beans",
+        "quantity": "¼ cup finely chopped",
+        "grams": 25
+      },
+      {
+        "name": "Garlic",
+        "quantity": "2, crushed",
+        "grams": 6
+      },
+      {
+        "name": "Ginger",
+        "quantity": "½ inch, grated",
+        "grams": 4
+      },
+      {
+        "name": "Black pepper",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Cornflour",
+        "quantity": "1 tsp",
+        "grams": 3
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Boil 2.5 cups water with the ginger, garlic, vegetables and salt for 5 minutes.",
+      "Add the tofu and simmer 2 minutes.",
+      "Mix the cornflour in 2 tbsp water. Stir it in with the soy sauce and pepper.",
+      "Boil 2 more minutes until slightly thick."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=fZzK_TbL-0s"
+    ],
+    "allergens": [
+      "Gluten",
+      "Soy"
+    ],
+    "equipment": [
+      "Stove",
+      "Pot"
+    ]
+  },
+  {
+    "id": "R28A",
+    "title": "Egg Hakka Noodles",
+    "meal": "Dinner",
+    "cuisine": "Indo-Chinese",
+    "diet": "Eggetarian",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 18,
+    "waitingMin": 0,
+    "kcal": 547,
+    "protein": 24,
+    "ingredients": [
+      {
+        "name": "Hakka noodles, dry",
+        "quantity": "75g",
+        "grams": 75
+      },
+      {
+        "name": "Egg",
+        "quantity": "2",
+        "grams": 100
+      },
+      {
+        "name": "Cabbage",
+        "quantity": "⅓ cup sliced",
+        "grams": 35
+      },
+      {
+        "name": "Carrot",
+        "quantity": "⅓ cup sliced",
+        "grams": 40
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "⅓ cup sliced",
+        "grams": 45
+      },
+      {
+        "name": "Garlic",
+        "quantity": "3, chopped",
+        "grams": 9
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": "1 tbsp",
+        "grams": 16
+      },
+      {
+        "name": "Vinegar",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Black pepper",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Oil",
+        "quantity": "2 tsp",
+        "grams": 9
+      }
+    ],
+    "steps": [
+      "Boil the noodles as the pack says, drain, and rinse in cold water.",
+      "Heat half the oil, scramble the eggs until set, and set aside.",
+      "Add the remaining oil and fry the garlic and vegetables on high for 2 minutes.",
+      "Add the noodles, eggs, soy sauce, vinegar and pepper. Toss 1–2 minutes."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=GxerXnzENc0"
+    ],
+    "makeItVegan": "See R28B",
+    "allergens": [
+      "Egg",
+      "Gluten",
+      "Soy"
+    ],
+    "equipment": [
+      "Stove",
+      "Pot",
+      "Pan or wok"
+    ]
+  },
+  {
+    "id": "R28B",
+    "title": "Tofu Hakka Noodles",
+    "meal": "Dinner",
+    "cuisine": "Indo-Chinese",
+    "diet": "Vegan",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 20,
+    "waitingMin": 0,
+    "kcal": 500,
+    "protein": 22,
+    "ingredients": [
+      {
+        "name": "Hakka noodles, dry",
+        "quantity": "75g",
+        "grams": 75
+      },
+      {
+        "name": "Tofu, firm",
+        "quantity": "80g cubes",
+        "grams": 80
+      },
+      {
+        "name": "Cabbage",
+        "quantity": "⅓ cup sliced",
+        "grams": 35
+      },
+      {
+        "name": "Carrot",
+        "quantity": "⅓ cup sliced",
+        "grams": 40
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "⅓ cup sliced",
+        "grams": 45
+      },
+      {
+        "name": "Garlic",
+        "quantity": "3, chopped",
+        "grams": 9
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": "1 tbsp",
+        "grams": 16
+      },
+      {
+        "name": "Vinegar",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Black pepper",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Oil",
+        "quantity": "2 tsp",
+        "grams": 9
+      }
+    ],
+    "steps": [
+      "Boil the noodles as the pack says, drain, and rinse in cold water.",
+      "Heat half the oil, fry the tofu 4 minutes until golden, and set aside.",
+      "Add the remaining oil and fry the garlic and vegetables on high for 2 minutes.",
+      "Add the noodles, tofu, soy sauce, vinegar and pepper. Toss 1–2 minutes."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=9E9_A9z-Lks"
+    ],
+    "safety": "Use egg-free noodles for vegans. Check the pack.",
+    "allergens": [
+      "Gluten",
+      "Soy"
+    ],
+    "equipment": [
+      "Stove",
+      "Pot",
+      "Pan or wok"
+    ]
+  },
+  {
+    "id": "R29",
+    "title": "Desi Tomato-Garlic Pasta",
+    "meal": "Dinner",
+    "cuisine": "Italian-style",
+    "diet": "Vegetarian",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 23,
+    "waitingMin": 0,
+    "kcal": 514,
+    "protein": 17,
+    "ingredients": [
+      {
+        "name": "Penne pasta, dry",
+        "quantity": "80g",
+        "grams": 80
+      },
+      {
+        "name": "Tomato",
+        "quantity": "2, chopped",
+        "grams": 200
+      },
+      {
+        "name": "Garlic",
+        "quantity": "4, chopped",
+        "grams": 12
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "½, chopped",
+        "grams": 50
+      },
+      {
+        "name": "Tomato ketchup",
+        "quantity": "1 tbsp",
+        "grams": 17
+      },
+      {
+        "name": "Chili flakes",
+        "quantity": "½ tsp",
+        "grams": 1
+      },
+      {
+        "name": "Oregano",
+        "quantity": "½ tsp",
+        "grams": 0.5
+      },
+      {
+        "name": "Oil",
+        "quantity": "2 tsp",
+        "grams": 9
+      },
+      {
+        "name": "Cheese (optional)",
+        "quantity": "20g",
+        "grams": 20
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Boil the pasta in salted water as the pack says. Save ¼ cup of the water, then drain.",
+      "Heat the oil and fry the garlic for 30 seconds. Add the tomatoes, capsicum and salt and cook 7 minutes until mushy.",
+      "Stir in the ketchup, chili flakes, oregano, pasta and saved water.",
+      "Toss 1 minute and top with cheese."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=kO0N5xYOLBU"
+    ],
+    "makeItVegan": "Leave out the cheese",
+    "allergens": [
+      "Gluten",
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Pot",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R31",
+    "title": "Bangda Tawa Fry & Rice (mackerel)",
+    "meal": "Dinner",
+    "cuisine": "Mangalorean",
+    "diet": "Non-vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 20,
+    "waitingMin": 20,
+    "kcal": 780,
+    "protein": 42,
+    "ingredients": [
+      {
+        "name": "Mackerel / bangda (raw, cleaned)",
+        "quantity": "2 small, cleaned and slit",
+        "grams": 180
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "1.5 tsp",
+        "grams": 3.6
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Lemon juice",
+        "quantity": "1 tbsp",
+        "grams": 15
+      },
+      {
+        "name": "Rava",
+        "quantity": "2 tbsp",
+        "grams": 20
+      },
+      {
+        "name": "Oil",
+        "quantity": "3 tsp",
+        "grams": 13.5
+      },
+      {
+        "name": "Rice, cooked",
+        "quantity": "1 cup",
+        "grams": 160
+      },
+      {
+        "name": "Onion",
+        "quantity": "½, sliced",
+        "grams": 50
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Mix the chili powder, turmeric, ginger-garlic, lemon juice and salt into a paste.",
+      "Rub it over the fish and into the slits. Rest 20 minutes in the fridge.",
+      "Press both sides into the rava.",
+      "Shallow-fry in the oil on medium for 4–5 minutes per side, until crisp and the flesh flakes.",
+      "Serve with rice and sliced onion."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=SWkzswYXY2E"
+    ],
+    "safety": "Buy fresh, refrigerate at once and cook the same day. Cook until the flesh is opaque and flakes easily. Watch for bones.",
+    "allergens": [
+      "Fish",
+      "Gluten"
+    ],
+    "equipment": [
+      "Stove",
+      "Tawa"
+    ]
+  },
+  {
+    "id": "R34",
+    "title": "Anda Ghotala with Pav (egg gravy)",
+    "meal": "Dinner",
+    "cuisine": "Indian street food",
+    "diet": "Eggetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 35,
+    "waitingMin": 0,
+    "kcal": 563,
+    "protein": 29,
+    "ingredients": [
+      {
+        "name": "Egg",
+        "quantity": "3",
+        "grams": 150
+      },
+      {
+        "name": "Onion",
+        "quantity": "1, finely chopped",
+        "grams": 100
+      },
+      {
+        "name": "Tomato",
+        "quantity": "1, chopped",
+        "grams": 100
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Cumin seeds",
+        "quantity": "½ tsp",
+        "grams": 1
+      },
+      {
+        "name": "Pav bhaji masala",
+        "quantity": "1 tsp",
+        "grams": 2.5
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Butter",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Coriander leaves",
+        "quantity": "1 tbsp",
+        "grams": 3
+      },
+      {
+        "name": "Pav",
+        "quantity": "2",
+        "grams": 80
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Boil 2 of the eggs for 10 minutes, peel and grate them.",
+      "Heat the butter and fry the cumin, onion and ginger-garlic until golden.",
+      "Add the tomato, spices and salt and cook until soft.",
+      "Add ½ cup water and the grated eggs and bring to a simmer.",
+      "Crack in the raw egg and whisk briskly for 2–3 minutes until thick and fully cooked. Top with coriander.",
+      "Eat with toasted pav."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=djxcErg9Hl0"
+    ],
+    "safety": "Keep cooking until no runny raw egg is left.",
+    "allergens": [
+      "Egg",
+      "Gluten",
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan",
+      "Pot",
+      "Grater"
+    ]
+  },
+  {
+    "id": "R48",
+    "title": "Sesame & Peanut Noodles",
+    "meal": "Dinner",
+    "cuisine": "Asian-style",
+    "diet": "Vegan",
+    "tags": [
+      "Healthy fats & energy"
+    ],
+    "serves": 1,
+    "activeMin": 15,
+    "waitingMin": 0,
+    "kcal": 284,
+    "protein": 11,
+    "ingredients": [
+      {
+        "name": "Hakka noodles, boiled",
+        "quantity": "100g after boiling",
+        "grams": 100
+      },
+      {
+        "name": "Peanut butter",
+        "quantity": "1 tbsp",
+        "grams": 16
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": "1 tbsp",
+        "grams": 16
+      },
+      {
+        "name": "Vinegar",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Chili flakes",
+        "quantity": "½ tsp",
+        "grams": 1
+      },
+      {
+        "name": "Garlic",
+        "quantity": "1, minced",
+        "grams": 3
+      },
+      {
+        "name": "Cucumber",
+        "quantity": "¼ cup thin strips",
+        "grams": 30
+      },
+      {
+        "name": "Carrot",
+        "quantity": "¼ cup thin strips",
+        "grams": 30
+      },
+      {
+        "name": "Sesame seeds",
+        "quantity": "1 tsp toasted",
+        "grams": 3
+      }
+    ],
+    "steps": [
+      "Boil the noodles as the pack says and drain. Rinse in cold water for a cold bowl.",
+      "Whisk the peanut butter, soy sauce, vinegar, chili flakes, garlic and 2 tbsp warm water until creamy.",
+      "Toss the noodles, cucumber and carrot in the sauce.",
+      "Top with the sesame seeds."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=hUkD7kuX7TY"
+    ],
+    "safety": "Use egg-free noodles for vegans. Check the pack.",
+    "allergens": [
+      "Gluten",
+      "Peanut",
+      "Sesame",
+      "Soy"
+    ],
+    "equipment": [
+      "Stove",
+      "Pot",
+      "Bowl"
+    ]
+  },
+  {
+    "id": "R44",
+    "title": "Drumstick & Tomato Rasam (Bele Saaru)",
+    "meal": "Sides",
+    "cuisine": "Karnataka",
+    "diet": "Vegetarian",
+    "tags": [
+      "High fibre"
+    ],
+    "serves": 2,
+    "activeMin": 23,
+    "waitingMin": 0,
+    "kcal": 93,
+    "protein": 4,
+    "ingredients": [
+      {
+        "name": "Toor dal, cooked",
+        "quantity": "¼ cup, mashed",
+        "grams": 50
+      },
+      {
+        "name": "Tomato",
+        "quantity": "1, chopped",
+        "grams": 100
+      },
+      {
+        "name": "Drumstick (optional)",
+        "quantity": "4–5 pieces",
+        "grams": 60
+      },
+      {
+        "name": "Rasam powder",
+        "quantity": "1.5 tsp",
+        "grams": 4
+      },
+      {
+        "name": "Tamarind paste",
+        "quantity": "1 tsp",
+        "grams": 6
+      },
+      {
+        "name": "Mustard seeds",
+        "quantity": "½ tsp",
+        "grams": 1.7
+      },
+      {
+        "name": "Garlic",
+        "quantity": "2, crushed",
+        "grams": 6
+      },
+      {
+        "name": "Curry leaves",
+        "quantity": "6",
+        "grams": 1
+      },
+      {
+        "name": "Ghee",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Boil the tomato, drumstick, tamarind, rasam powder and salt in 2 cups water for 10–12 minutes, until the drumstick is soft.",
+      "Stir in the mashed dal and bring to a frothy simmer.",
+      "Heat the ghee, pop the mustard seeds, then add the garlic and curry leaves until golden.",
+      "Pour over the rasam. Serve with rice (not counted in the calories)."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=ZpmdUqzxFqo"
+    ],
+    "makeItVegan": "Use oil instead of ghee",
+    "allergens": [
+      "Milk",
+      "Mustard"
+    ],
+    "equipment": [
+      "Stove",
+      "Pot",
+      "Small pan"
+    ]
+  },
+  {
+    "id": "R45",
+    "title": "Cabbage, Peas & Carrot Palya",
+    "meal": "Sides",
+    "cuisine": "Karnataka",
+    "diet": "Vegan",
+    "tags": [
+      "High fibre"
+    ],
+    "serves": 1,
+    "activeMin": 18,
+    "waitingMin": 0,
+    "kcal": 163,
+    "protein": 5,
+    "ingredients": [
+      {
+        "name": "Cabbage",
+        "quantity": "1.5 cups finely shredded",
+        "grams": 110
+      },
+      {
+        "name": "Green peas",
+        "quantity": "¼ cup",
+        "grams": 35
+      },
+      {
+        "name": "Carrot",
+        "quantity": "¼ cup grated",
+        "grams": 30
+      },
+      {
+        "name": "Fresh coconut, grated",
+        "quantity": "2 tbsp grated",
+        "grams": 10
+      },
+      {
+        "name": "Mustard seeds",
+        "quantity": "½ tsp",
+        "grams": 1.7
+      },
+      {
+        "name": "Urad dal",
+        "quantity": "½ tsp",
+        "grams": 2
+      },
+      {
+        "name": "Green chili",
+        "quantity": "1",
+        "grams": 4
+      },
+      {
+        "name": "Curry leaves",
+        "quantity": "6",
+        "grams": 1
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Oil",
+        "quantity": "1 tsp",
+        "grams": 4.5
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Heat the oil and fry the urad dal until golden. Add the mustard seeds, chili and curry leaves and let them pop.",
+      "Add the cabbage, carrot, peas, turmeric and salt.",
+      "Stir-fry uncovered on medium-high for 5–6 minutes so it stays crunchy.",
+      "Finish with the coconut. Serve with chapati or rice (not counted in the calories)."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=SLHVADjcPXw"
+    ],
+    "allergens": [
+      "Coconut",
+      "Mustard"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R21",
+    "title": "Sprouts Chaat",
+    "meal": "Snacks & drinks",
+    "cuisine": "Indian street food",
+    "diet": "Vegan",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 10,
+    "waitingMin": 0,
+    "kcal": 56,
+    "protein": 4,
+    "ingredients": [
+      {
+        "name": "Moong sprouts",
+        "quantity": "1 cup",
+        "grams": 105
+      },
+      {
+        "name": "Onion",
+        "quantity": "2 tbsp chopped",
+        "grams": 20
+      },
+      {
+        "name": "Tomato",
+        "quantity": "2 tbsp chopped",
+        "grams": 25
+      },
+      {
+        "name": "Chaat masala",
+        "quantity": "½ tsp",
+        "grams": 1.2
+      },
+      {
+        "name": "Lemon juice",
+        "quantity": "1 tbsp",
+        "grams": 15
+      },
+      {
+        "name": "Coriander leaves",
+        "quantity": "1 tbsp",
+        "grams": 3
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Boil or steam the sprouts for 5 minutes until steaming hot all through, then drain.",
+      "Mix with the onion, tomato, chaat masala, lemon juice, coriander and salt.",
+      "Eat fresh."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=2Y_qvWgs34Q"
+    ],
+    "safety": "Raw sprouts can carry harmful bacteria. Always boil or steam them first, even if a video uses them raw.",
+    "allergens": [],
+    "equipment": [
+      "Stove",
+      "Pot"
+    ]
+  },
+  {
+    "id": "R22",
+    "title": "Roasted Masala Makhana & Peanuts",
+    "meal": "Snacks & drinks",
+    "cuisine": "Indian",
+    "diet": "Vegan",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 8,
+    "waitingMin": 0,
+    "kcal": 163,
+    "protein": 5,
+    "ingredients": [
+      {
+        "name": "Makhana",
+        "quantity": "1 cup",
+        "grams": 25
+      },
+      {
+        "name": "Peanuts",
+        "quantity": "1 tbsp",
+        "grams": 9
+      },
+      {
+        "name": "Oil",
+        "quantity": "½ tsp",
+        "grams": 2.3
+      },
+      {
+        "name": "Turmeric powder",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Chaat masala",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Black pepper",
+        "quantity": "a pinch",
+        "grams": 0.3
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Heat the oil on low. Roast the peanuts for 2 minutes.",
+      "Add the makhana and roast 5 minutes, stirring, until it snaps when pressed.",
+      "Switch off and toss with the spices and salt while hot."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=DXBlydkNUGA"
+    ],
+    "allergens": [
+      "Peanut"
+    ],
+    "equipment": [
+      "Stove",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R23A",
+    "title": "South Indian Filter Coffee",
+    "meal": "Snacks & drinks",
+    "cuisine": "South Indian",
+    "diet": "Vegetarian",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 5,
+    "waitingMin": 15,
+    "kcal": 110,
+    "protein": 5,
+    "ingredients": [
+      {
+        "name": "Filter coffee decoction",
+        "quantity": "2 tbsp",
+        "grams": 30
+      },
+      {
+        "name": "Milk, toned",
+        "quantity": "150 ml",
+        "grams": 155
+      },
+      {
+        "name": "Sugar",
+        "quantity": "1 tsp",
+        "grams": 4
+      }
+    ],
+    "steps": [
+      "Add coffee powder to the filter, pour in hot water, and leave 15 minutes to drip. Ready-made decoction also works.",
+      "Heat the milk until it just boils.",
+      "Mix the decoction, milk and sugar.",
+      "Pour between two tumblers to froth."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=_vgCSi5WQPQ"
+    ],
+    "makeItVegan": "Use soy or oat milk",
+    "allergens": [
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Coffee filter",
+      "Small pot"
+    ]
+  },
+  {
+    "id": "R23B",
+    "title": "Ginger Chai",
+    "meal": "Snacks & drinks",
+    "cuisine": "Indian",
+    "diet": "Vegetarian",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 7,
+    "waitingMin": 0,
+    "kcal": 95,
+    "protein": 4,
+    "ingredients": [
+      {
+        "name": "Milk, toned",
+        "quantity": "½ cup",
+        "grams": 125
+      },
+      {
+        "name": "Tea powder",
+        "quantity": "1.5 tsp",
+        "grams": 3
+      },
+      {
+        "name": "Ginger",
+        "quantity": "½ inch, crushed",
+        "grams": 4
+      },
+      {
+        "name": "Cardamom",
+        "quantity": "1",
+        "grams": 0.3
+      },
+      {
+        "name": "Sugar",
+        "quantity": "1 tsp",
+        "grams": 4
+      }
+    ],
+    "steps": [
+      "Boil ½ cup water with the ginger, cardamom and tea powder for 2 minutes.",
+      "Add the milk and sugar and boil 2 minutes more.",
+      "Strain into a cup."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=6eiCwnVYp3A"
+    ],
+    "makeItVegan": "Use soy or oat milk",
+    "allergens": [
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Small pot"
+    ]
+  },
+  {
+    "id": "R27",
+    "title": "Pan-Fried Gobi Manchurian",
+    "meal": "Snacks & drinks",
+    "cuisine": "Indo-Chinese",
+    "diet": "Vegan",
+    "tags": [],
+    "serves": 1,
+    "activeMin": 28,
+    "waitingMin": 0,
+    "kcal": 391,
+    "protein": 8,
+    "ingredients": [
+      {
+        "name": "Cauliflower",
+        "quantity": "200g small florets",
+        "grams": 200
+      },
+      {
+        "name": "Cornflour",
+        "quantity": "2 tbsp",
+        "grams": 16
+      },
+      {
+        "name": "Maida",
+        "quantity": "1 tbsp",
+        "grams": 8
+      },
+      {
+        "name": "Garlic",
+        "quantity": "3, chopped",
+        "grams": 9
+      },
+      {
+        "name": "Onion",
+        "quantity": "½, chopped",
+        "grams": 50
+      },
+      {
+        "name": "Capsicum",
+        "quantity": "½, chopped",
+        "grams": 50
+      },
+      {
+        "name": "Soy sauce",
+        "quantity": "1 tbsp",
+        "grams": 16
+      },
+      {
+        "name": "Chili sauce",
+        "quantity": "1 tsp",
+        "grams": 6
+      },
+      {
+        "name": "Tomato ketchup",
+        "quantity": "1 tbsp",
+        "grams": 17
+      },
+      {
+        "name": "Oil",
+        "quantity": "1.5 tbsp",
+        "grams": 20
+      }
+    ],
+    "steps": [
+      "Boil the florets for 3 minutes, drain, and dry well.",
+      "Mix the cornflour, maida and about 2 tbsp water into a batter and coat the florets.",
+      "Pan-fry in 1 tbsp oil, turning, for 8 minutes until crisp. Set aside.",
+      "Heat the remaining oil on high and fry the garlic, onion and capsicum for 2 minutes.",
+      "Add the sauces, toss in the gobi for 1 minute, and serve at once."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=RpLQqVT6R-A"
+    ],
+    "allergens": [
+      "Gluten",
+      "Soy"
+    ],
+    "equipment": [
+      "Stove",
+      "Pot",
+      "Pan"
+    ]
+  },
+  {
+    "id": "R35A",
+    "title": "Crispy Chicken Popcorn",
+    "meal": "Snacks & drinks",
+    "cuisine": "Continental",
+    "diet": "Non-vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 20,
+    "waitingMin": 0,
+    "kcal": 328,
+    "protein": 35,
+    "ingredients": [
+      {
+        "name": "Chicken breast, boneless (raw)",
+        "quantity": "150g bite-sized pieces",
+        "grams": 150
+      },
+      {
+        "name": "Curd",
+        "quantity": "2 tbsp",
+        "grams": 30
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "½ tsp, or peri-peri",
+        "grams": 1.2
+      },
+      {
+        "name": "Black pepper",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Cornflour",
+        "quantity": "2 tbsp",
+        "grams": 16
+      },
+      {
+        "name": "Oil",
+        "quantity": "1.5 tsp",
+        "grams": 7
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Mix the chicken with the curd, ginger-garlic, spices and salt.",
+      "Toss the pieces in the cornflour until coated. Crushed oats also work.",
+      "Pan: heat the oil in a non-stick pan and fry 7–8 minutes, turning, until crisp.",
+      "Air fryer: brush with the oil and cook at 190°C for 10–12 minutes, shaking once.",
+      "Cut the biggest piece open to check it is cooked through."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=KCnjA0Fn9wI"
+    ],
+    "safety": "Use small boneless pieces. Marinate in the fridge. Cook until no pink remains (74°C inside).",
+    "allergens": [
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Non-stick pan (or air fryer)"
+    ]
+  },
+  {
+    "id": "R35B",
+    "title": "Crispy Paneer Popcorn",
+    "meal": "Snacks & drinks",
+    "cuisine": "Continental",
+    "diet": "Vegetarian",
+    "tags": [
+      "High protein"
+    ],
+    "serves": 1,
+    "activeMin": 17,
+    "waitingMin": 0,
+    "kcal": 592,
+    "protein": 29,
+    "ingredients": [
+      {
+        "name": "Paneer",
+        "quantity": "150g cubes",
+        "grams": 150
+      },
+      {
+        "name": "Curd",
+        "quantity": "2 tbsp",
+        "grams": 30
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "quantity": "1 tsp",
+        "grams": 5
+      },
+      {
+        "name": "Red chili powder",
+        "quantity": "½ tsp, or peri-peri",
+        "grams": 1.2
+      },
+      {
+        "name": "Black pepper",
+        "quantity": "¼ tsp",
+        "grams": 0.6
+      },
+      {
+        "name": "Cornflour",
+        "quantity": "2 tbsp",
+        "grams": 16
+      },
+      {
+        "name": "Oil",
+        "quantity": "1.5 tsp",
+        "grams": 7
+      },
+      {
+        "name": "Salt",
+        "quantity": "to taste",
+        "grams": 2
+      }
+    ],
+    "steps": [
+      "Mix the paneer with the curd, ginger-garlic, spices and salt.",
+      "Toss the cubes in the cornflour until coated. Crushed oats also work.",
+      "Pan: heat the oil in a non-stick pan and fry 5–6 minutes, turning, until crisp.",
+      "Air fryer: brush with the oil and cook at 190°C for 8–10 minutes, shaking once."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=NRfJ1lPFynI"
+    ],
+    "allergens": [
+      "Milk"
+    ],
+    "equipment": [
+      "Stove",
+      "Non-stick pan (or air fryer)"
+    ]
+  },
+  {
+    "id": "R50",
+    "title": "Chia, Flax & Banana Almond-Butter Toast",
+    "meal": "Snacks & drinks",
+    "cuisine": "Continental",
+    "diet": "Vegan",
+    "tags": [
+      "Healthy fats & energy"
+    ],
+    "serves": 1,
+    "activeMin": 7,
+    "waitingMin": 0,
+    "kcal": 405,
+    "protein": 13,
+    "ingredients": [
+      {
+        "name": "Multigrain bread",
+        "quantity": "2 slices, toasted",
+        "grams": 60
+      },
+      {
+        "name": "Almond butter",
+        "quantity": "1.5 tbsp",
+        "grams": 24
+      },
+      {
+        "name": "Banana",
+        "quantity": "1, sliced",
+        "grams": 100
+      },
+      {
+        "name": "Chia seeds",
+        "quantity": "½ tsp",
+        "grams": 2
+      },
+      {
+        "name": "Flax seeds",
+        "quantity": "½ tsp",
+        "grams": 1.5
+      },
+      {
+        "name": "Cinnamon",
+        "quantity": "a pinch",
+        "grams": 0.3
+      }
+    ],
+    "steps": [
+      "Toast the bread.",
+      "Spread the almond butter over the warm toast. Peanut butter also works.",
+      "Layer the banana on top and sprinkle with the seeds and cinnamon."
+    ],
+    "videos": [
+      "https://www.youtube.com/watch?v=acDME19ujdE"
+    ],
+    "allergens": [
+      "Gluten",
+      "Tree nuts"
+    ],
+    "equipment": [
+      "Toaster or tawa"
+    ]
+  }
+]

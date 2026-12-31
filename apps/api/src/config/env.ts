@@ -21,6 +21,48 @@ const envSchema = z.object({
     ),
   TRUST_PROXY: z.coerce.number().int().min(0).default(0),
   OTP_PROVIDER: z.enum(['console']).default('console'),
+  /** OAuth client IDs whose Google sign-ins we accept, separated by commas. */
+  GOOGLE_CLIENT_IDS: z
+    .string()
+    .default('')
+    .transform((v) =>
+      v
+        .split(',')
+        .map((id) => id.trim())
+        .filter(Boolean),
+    ),
+  /** "console" prints email codes to the log, in development only. */
+  EMAIL_PROVIDER: z.enum(['console', 'resend']).default('console'),
+  RESEND_API_KEY: z.string().optional(),
+  EMAIL_FROM: z.string().default('Meal It Yourself <onboarding@resend.dev>'),
+  /** "off" plans with the built-in rules only. */
+  AI: z.enum(['on', 'off']).default('on'),
+  /** Without a key, the app plans with the built-in rules only. */
+  GEMINI_API_KEY: z
+    .string()
+    .optional()
+    .transform((v) => v || undefined),
+  AI_MODEL: z.string().default('gemini-3.5-flash-lite'),
+  /** Without a token, prices are never fetched. */
+  APIFY_TOKEN: z
+    .string()
+    .optional()
+    .transform((v) => v || undefined),
+  APIFY_BLINKIT_ACTOR: z.string().default('solidcode/blinkit-scraper'),
+  /** Products read for each ingredient at first. Apify charges per product. */
+  APIFY_FIRST_RESULTS: z.coerce.number().int().min(1).max(50).default(3),
+  /** Products read for an ingredient the first look did not find. */
+  APIFY_MAX_RESULTS: z.coerce.number().int().min(1).max(50).default(8),
+  /** The scraper's price. The highest one, for Apify's free plan. */
+  APIFY_USD_PER_1000: z.coerce.number().positive().default(2.25),
+  /** No fetch starts that could take a calendar month (UTC) past this. */
+  APIFY_MONTHLY_LIMIT_USD: z.coerce.number().min(0).default(5),
+  /** Needed to add recipes and refresh prices over HTTP. */
+  ADMIN_KEY: z
+    .string()
+    .optional()
+    .transform((v) => v || undefined)
+    .pipe(z.string().min(24).optional()),
 });
 
 const parsed = envSchema.safeParse(process.env);

@@ -27,6 +27,7 @@
     "@types/supertest": "^7.2.1",
     "eslint": "^9.39.5",
     "globals": "^17.15.0",
+    "pdfjs-dist": "^6.5.438",
     "pino-pretty": "^13.2.0",
     "prisma": "7.10.1",
     "supertest": "^7.3.2",
@@ -49,6 +50,10 @@
     "db:deploy": "prisma migrate deploy",
     "db:seed": "prisma db seed",
     "db:studio": "prisma studio",
-    "postinstall": "prisma generate"
+    "postinstall": "prisma generate",
+    "catalogue:load": "tsx scripts/load-catalogue.ts",
+    "recipes:parse": "tsx scripts/parse-recipe-pdf.ts",
+    "recipes:import": "tsx scripts/import-recipes.ts",
+    "prices:fetch": "tsx scripts/fetch-prices.ts"
   }
 }

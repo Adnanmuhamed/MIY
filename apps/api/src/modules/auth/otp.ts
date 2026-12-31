@@ -1,30 +1,19 @@
 import { randomInt } from 'node:crypto';
 import { OTP_LENGTH } from '@miy/shared';
 import { env, isProduction } from '../../config/env';
+import { HttpError } from '../../lib/http-error';
 import { logger } from '../../lib/logger';
 
 /**
- * Plumbing for phone + OTP login. No endpoints use this yet.
- * To go live, add an SMS provider (e.g. MSG91, Twilio, Gupshup) that implements OtpSender.
+ * Sends a code to a mobile number. To go live, add an SMS provider here (e.g. MSG91, Twilio, Gupshup).
  * Note: bulk/transactional SMS in India needs DLT registration of the sender ID and template.
  */
-export interface OtpSender {
-  send(phone: string, code: string): Promise<void>;
-}
-
-class ConsoleOtpSender implements OtpSender {
-  async send(phone: string, code: string) {
-    logger.info(`[DEV ONLY] OTP for ${phone}: ${code}`);
-  }
-}
-
-export function createOtpSender(): OtpSender {
+export async function sendOtp(phone: string, code: string): Promise<void> {
   switch (env.OTP_PROVIDER) {
     case 'console':
-      if (isProduction) {
-        throw new Error('OTP_PROVIDER=console must not be used in production');
-      }
-      return new ConsoleOtpSender();
+      if (isProduction)
+        throw new HttpError(503, 'SMS_NOT_READY', "Mobile sign-in isn't available right now");
+      logger.info(`[DEV ONLY] Code for ${phone}: ${code}`);
   }
 }
 

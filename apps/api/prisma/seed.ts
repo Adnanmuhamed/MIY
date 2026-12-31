@@ -1,13 +1,15 @@
+import { readFileSync } from 'node:fs';
+import { INGREDIENTS } from '../data/ingredients';
+import { recipeInputSchema } from '../src/domain/recipes';
 import { prisma } from '../src/lib/prisma';
+import { loadCatalogue } from '../src/services/load';
 
 async function main() {
-  // Development data only. Never run this against production.
-  await prisma.user.upsert({
-    where: { phone: '+919999999999' },
-    update: {},
-    create: { phone: '+919999999999', name: 'Dev User' },
-  });
-  console.log('Seed complete');
+  const recipes = (
+    JSON.parse(readFileSync(new URL('../data/recipes.json', import.meta.url), 'utf8')) as unknown[]
+  ).map((r) => recipeInputSchema.parse(r));
+  await loadCatalogue(INGREDIENTS, recipes);
+  console.log(`Seed complete: ${recipes.length} recipes, ${INGREDIENTS.length} ingredients`);
 }
 
 main()

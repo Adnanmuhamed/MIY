@@ -1,0 +1,66 @@
+/* ===== You. Class prefix y-. A deep header with the person's own thali; everything to read or change is on white. ===== */
+.y-in{display:grid;grid-template-columns:minmax(0,1fr)}
+.y-stage{background:var(--deep)}
+.y-top{position:relative;overflow:clip;min-height:168px;display:flex;align-items:flex-end}
+.y-food{position:absolute;inset:0}
+.y-plate{position:absolute;width:300px;height:300px;right:-112px;top:-66px;transform:rotate(calc(var(--at,215deg) - var(--turn,0deg)))}
+.y-plate svg{display:block;width:100%;height:100%;overflow:visible}
+.y-stage:not(.part) .y-plate{--at:0deg}
+.y-words{position:relative;width:calc(100% - 176px);padding:64px 0 20px var(--pad)}
+.y-words h1{font-size:2.75rem}.y-words h1.long{font-size:2rem;line-height:1.05}.y-words p{margin-top:8px}
+.y-demo{position:absolute;right:var(--pad);top:calc(var(--safe-t) + 12px);min-width:88px;background:var(--white);color:var(--ink);box-shadow:none}
+
+.y-kept{display:flex;align-items:center;gap:12px;min-height:72px;padding:12px var(--pad)}
+.y-kept>.ic{flex:none;color:var(--deep)}.y-kept p{flex:1;min-width:0}.y-kept b{display:block;font:500 1.125rem/1.375rem var(--text-face)}.y-kept small{display:block;font:400 1rem/1.25rem var(--text-face);color:var(--grey)}
+.y-kept .pill,.y-kept .act{flex:none}
+
+.y-sec{padding:28px var(--pad) 24px;border-top:8px solid var(--mist)}
+.y-sec>.t-text{margin-top:8px;max-width:38ch}
+
+/* Four groups. A closed one says what is in it; every answer inside opens its question. */
+.y-told{padding-inline:0;padding-bottom:0}.y-told h2{padding:0 var(--pad) 8px}
+.y-group+.y-group{border-top:1px solid var(--line)}
+.y-group .row{min-height:72px}.y-group .row>.ic{color:var(--grey);transition:transform 200ms var(--e-slide)}
+.y-group [aria-expanded=true]>.ic{rotate:180deg}
+.y-group ul{padding-bottom:12px}
+.y-group .y-row{min-height:64px;padding-block:10px}.y-group .y-row::before{display:none}
+.y-row b{font:500 1.125rem/1.5rem var(--text-face)}.y-row>span:first-child{overflow-wrap:anywhere}
+.y-told ol li{padding:14px var(--pad)}.y-told ol li+li{border-top:1px solid var(--line)}.y-told ol b{display:block;font:700 1.25rem/1.5rem var(--display)}.y-told ol span{color:var(--grey)}
+
+.y-sec ul:has(.y-dish){margin-top:8px}
+.y-dish{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;min-height:96px;padding:12px 0}.y-dish+.y-dish{border-top:1px solid var(--line)}
+.y-dish .pill{flex:none;padding:8px 16px;box-shadow:inset 0 0 0 2px var(--grey)}.y-dish b{flex:1 1 5.5rem;min-width:0;font:700 1.25rem/1.5rem var(--display)}.y-dish .plate{width:72px}
+
+/* Reminders */
+.y-rem>.switch{margin-top:8px}
+.switch small{display:block;font:400 1rem/1.25rem var(--text-face);color:var(--grey)}
+.y-set{padding-top:8px}.y-set .switch{min-height:68px}
+.y-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.y-days button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:60px;border-radius:22px;background:var(--mint);font:500 1rem/1.125rem var(--text-face)}
+.y-days .ic{visibility:hidden}.y-days [aria-pressed=true]{background:var(--green)}.y-days [aria-pressed=true] .ic{visibility:visible}
+.y-few:not(:empty){margin-top:10px;font:500 1rem/1.375rem var(--text-face)}
+.y-picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:16px 12px;align-items:end;margin:20px 0 12px}
+.y-pick>span{display:block}.y-pick>span:last-child{position:relative}.y-pick .field{padding-right:44px;cursor:pointer}.y-pick .ic{position:absolute;right:14px;top:50%;translate:0 -50%;pointer-events:none}
+.y-app .switch{margin-top:8px;min-height:68px}
+.y-links{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:4px}
+.y-reset{padding:24px var(--pad) 28px;border-top:8px solid var(--mist)}
+.y-ends{padding:12px 0 24px}.y-by{margin-top:16px}.sheet>.y-by:has(+.slab){margin-bottom:24px}
+
+@media(hover:hover){.y-days button:not([aria-pressed=true]):hover{box-shadow:inset 0 0 0 2px var(--ink)}.y-demo:hover{background:var(--mist);box-shadow:none}}
+@media(max-width:359px){.y-days{grid-template-columns:repeat(4,1fr)}.y-words{width:calc(100% - 140px)}.y-words h1{font-size:2.25rem}.y-words h1.long{font-size:1.625rem}.y-plate{width:260px;height:260px}}
+
+/* ===== A phone on its side ===== */
+
+/* ===== Demo tools (markup in main.js) ===== */
+.y-dm>*{flex:none}
+.y-dm-warn{display:flex;gap:10px;margin-top:14px;font:400 1.0625rem/1.375rem var(--text-face)}
+.y-dm-top{margin-top:20px}.y-dm .slab b{font-size:1.5rem;line-height:1.75rem}
+.y-dm-line{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;padding:8px var(--pad);font:500 1.125rem/1.5rem var(--text-face)}.y-dm-line+.y-dm-line{border-top:1px solid var(--line)}
+.y-dm-h{padding-top:28px}.y-dm-p{margin-top:6px}
+.sheet .y-dm-all{margin-top:12px}
+.y-dm-all section{padding:16px 0 12px;background:none;color:var(--ink);border-top:1px solid var(--line)}.y-dm-all h4{margin:0;padding:0 var(--pad) 4px;font:700 1.125rem/1.375rem var(--display)}
+.y-dm-all section>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr))}
+.y-dm-all button{display:flex;align-items:center;gap:10px;min-height:48px;padding:6px 8px 6px var(--pad);font:400 1.0625rem/1.25rem var(--text-face)}
+.y-dm-all i{min-width:1.3em;font:700 1.0625rem/1.25rem var(--text-face);color:var(--grey)}
+.y-dm-all [aria-current]{background:var(--mint);font-weight:500}
+@media(hover:hover){.y-dm-line:hover,.y-dm-all button:not([aria-current]):hover{background:var(--mist)}}

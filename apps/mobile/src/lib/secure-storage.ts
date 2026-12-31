@@ -7,7 +7,4 @@ export const secureStorage = {
   remove: (key: string) => SecureStore.deleteItemAsync(key),
 };
 
-export const StorageKeys = {
-  accessToken: 'miy.accessToken',
-  refreshToken: 'miy.refreshToken',
-} as const;
+export { StorageKeys } from './storage-keys';

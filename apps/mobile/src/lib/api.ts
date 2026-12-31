@@ -1,37 +1,42 @@
 import axios, { isAxiosError } from 'axios';
 import type { ApiError } from '@miy/shared';
 import { env } from '@/config/env';
-import { useAuthStore } from '@/stores/auth-store';
+import i18n from '@/i18n';
+import { useHome } from '@/stores/home-store';
 
 export const api = axios.create({
-  baseURL: env.apiUrl,
-  timeout: 15_000,
+  baseURL: `${env.apiUrl}/v1`,
+  timeout: 20_000,
 });
 
-api.interceptors.request.use((config) => {
-  const token = useAuthStore.getState().accessToken;
-  if (token) {
-    config.headers.Authorization = `Bearer ${token}`;
-  }
+/** Planning asks AI, which can take a while. */
+export const SLOW = { timeout: 150_000 };
+
+api.interceptors.request.use(async (config) => {
+  config.headers.Authorization = `Bearer ${await useHome.getState().start()}`;
   return config;
 });
 
 api.interceptors.response.use(
   (response) => response,
   async (error) => {
-    // TODO: once the refresh endpoint exists, try a token refresh here before signing out.
-    if (isAxiosError(error) && error.response?.status === 401) {
-      await useAuthStore.getState().signOut();
-    }
+    // The home no longer exists on the server, so the app starts from the beginning.
+    if (isAxiosError(error) && error.response?.status === 401) await useHome.getState().forget();
     return Promise.reject(error);
   },
 );
+
+export const errorCode = (error: unknown) =>
+  isAxiosError<ApiError>(error) ? (error.response?.data?.error?.code ?? null) : null;
+export const errorDetails = (error: unknown) =>
+  isAxiosError<ApiError>(error) ? error.response?.data?.error?.details : undefined;
 
 /** Readable message from any API or network error. */
 export function getErrorMessage(error: unknown): string {
   if (isAxiosError<ApiError>(error)) {
     if (error.response?.data?.error?.message) return error.response.data.error.message;
-    if (!error.response) return 'No internet connection or the server is unreachable';
+    if (error.code === 'ECONNABORTED') return i18n.t('common.slow');
+    if (!error.response) return i18n.t('common.offline');
   }
-  return 'Something went wrong';
+  return i18n.t('common.wrong');
 }

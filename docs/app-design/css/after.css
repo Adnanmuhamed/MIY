@@ -1,0 +1,111 @@
+/* ===== Dinner's done, Your week, Next week. Class prefix r-. Phone first: one field of colour, then white; from 1024px two halves. ===== */
+.r-half{min-height:var(--view);display:flex;flex-direction:column}
+.r-stage{position:relative;overflow:clip;flex:none}
+/* Below 1024px the white part has no box of its own, so the button sticks to the window from the first line on */
+.r-side{display:contents}
+.r-side>.foot{margin-top:auto}
+.r-words{position:relative;padding:16px var(--pad) 24px}
+.r-words .t-poster+.t-text{margin-top:8px}
+/* The plate lies on the field and is cut by the top and right edge; the words start under its rim */
+.r-art{position:relative;height:var(--art,260px)}
+.r-art .plate{position:absolute;right:-14%;bottom:0;width:max(118%,calc(var(--art,260px) + 40px))}
+.r-tally{padding:20px 0 24px}
+
+/* ----- Dinner's done ----- */
+.r-done h1{font-size:min(var(--poster),14cqw)}
+.r-done .r-stage{flex:100 0 auto;display:flex;flex-direction:column}
+.r-done .r-art{flex:1;height:auto;min-height:clamp(120px,19cqh,300px)}
+.r-dish{margin-top:8px;font:500 1.25rem/1.5rem var(--text-face)}
+.r-undo{position:absolute;right:var(--pad);top:calc(var(--safe-t) + 12px);background:var(--white);box-shadow:0 2px 10px rgb(32 33 36/.28);padding-left:14px;min-width:88px}
+.r-count{display:flex;align-items:center;gap:12px;padding:0 var(--pad) 16px;font:700 1.25rem/1.5rem var(--display)}
+.r-count b{display:block;font:700 4.5rem/.86 var(--display);letter-spacing:-.04em}
+.r-ask{padding:0 var(--pad) 20px}.r-ask .trio{margin-top:12px}
+.r-ask .trio [aria-pressed=true]{background:var(--green)}
+/* Mint means planned: the next dish, its plate cut by the wall */
+.r-up{position:relative;overflow:clip;display:flex;align-items:center;width:100%;min-height:112px;padding:16px 172px 16px var(--pad);background:var(--mint)}
+.r-up small{display:block;font:400 1rem/1.25rem var(--text-face)}.r-up b{display:block;margin-top:4px;font:700 1.5rem/1.75rem var(--display);overflow-wrap:break-word}
+.r-up .plate{position:absolute;right:-28px;top:50%;width:176px;translate:0 -50%}
+.r-prep{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;padding:12px var(--pad);background:var(--peach)}
+.r-prep .chip{flex:none}
+
+/* ----- Your week: every cooked dish on the table ----- */
+.r-recap .r-stage{flex:1 0 auto;display:flex;flex-direction:column}
+.r-recap .r-stage .r-words{padding:72px var(--pad) 20px}
+.r-recap h1{display:flex;align-items:flex-end;gap:14px}.r-num{margin-left:-6px}.r-recap h1 .t-head{padding-bottom:6px;max-width:12ch}
+.r-recap .r-words .t-text{margin-top:14px}
+.r-plates{display:flex;flex-wrap:wrap;gap:8px;padding:0 var(--pad) 28px}
+.r-plates li{width:calc((100% - 24px)/4)}
+.r-plates.k3 li{width:calc((100% - 16px)/3)}.r-plates.k2 li{width:calc((100% - 8px)/2)}
+.r-plates button{display:block;width:100%;border-radius:50%}.r-plates button:focus-visible{outline-offset:2px;box-shadow:none}
+.r-plates .plate{width:100%;transition:transform 280ms var(--e-land)}
+/* Up to three across while there are few, then four, so the food stays large. A single dish is as large as the field allows */
+.r-plates.k1{flex:1 0 min(62cqw,34cqh);position:relative;padding:0}.r-plates.k1 li{position:absolute;width:112%;left:16%}
+.r-come{padding:4px var(--pad) 28px}.r-come>.t-text{margin-top:8px}
+.r-list{margin-top:12px}.r-list li{display:flex;align-items:center;gap:12px;min-height:72px}.r-list li+li{border-top:1px solid var(--line)}
+.r-name{flex:1;min-width:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center;padding:12px 0;cursor:inherit}button.r-name:enabled{cursor:pointer}
+.r-name b{display:block;font:700 1.25rem/1.5rem var(--display);overflow-wrap:break-word}.r-name small{display:block;font:400 1rem/1.25rem var(--text-face);color:var(--grey)}
+.r-heart{display:grid;place-items:center;flex:none;width:52px;height:52px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--grey)}
+.r-heart[aria-pressed=true]{background:var(--green);box-shadow:none}
+/* Nothing cooked */
+.r-kind .r-stage{flex:100 0 auto;display:flex;flex-direction:column}.r-kind .r-art{flex:1;height:auto;min-height:clamp(140px,34cqh,420px)}
+.r-kind .r-stage .r-words{padding-top:20px;padding-bottom:28px}
+.r-pick .ic{color:var(--grey)}.r-pick{min-height:64px}
+
+/* ----- Next week: choosing ----- */
+.r-next form .r-stage{flex:1 0 auto;display:flex;flex-direction:column}
+.r-next form .r-words{padding:calc(var(--safe-t) + 12px) var(--pad) 0 calc(var(--pad) + 64px)}
+.r-next form h1{font-size:clamp(2.25rem,12cqw,3rem);line-height:3rem}
+.r-next form .r-words .t-text{margin-top:0}
+.r-days{display:flex;flex-wrap:wrap;justify-content:center;align-content:center;flex:1;gap:6px;padding:14px var(--pad) 22px}
+.r-days button{position:relative;width:calc((100% - 18px)/4);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;container-type:inline-size}
+.r-days button>*{grid-area:1/1}.r-days button>.sr{align-self:end}
+.r-days button:focus-visible{outline-offset:2px;box-shadow:none}
+.r-pl{position:relative;display:block;width:100%;aspect-ratio:1}.r-pl .plate{position:absolute;inset:0}
+.r-pl i{display:none;position:absolute;inset:11%;border-radius:50%;background:var(--green)}
+.r-dn{position:relative;display:grid;justify-items:center;font:700 min(max(1.125rem,24cqw),31cqw)/1 var(--display)}.r-dn .ic{display:none;width:28cqw;height:28cqw;margin-top:-6cqw}
+[aria-pressed=true]>.r-pl i,[aria-pressed=true]>.r-dn .ic{display:block}
+.r-diff{padding:24px var(--pad) 0}
+.r-chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.5rem),1fr));gap:8px;margin-top:14px}
+.r-chips .chip{min-height:52px;gap:8px;padding:6px 6px 6px 8px}.r-chips .chip:only-child{justify-self:start;padding-right:20px}
+.r-said li{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;margin-top:14px;font:400 1.0625rem/1.5rem var(--text-face)}.r-said li>span:nth-child(2){flex:1;min-width:190px}
+.r-step{display:flex;align-items:center;gap:4px}.r-step b{min-width:32px;text-align:center;font:700 1.5rem/1 var(--text-face)}.r-step .round{box-shadow:inset 0 0 0 2px var(--grey)}.r-step [aria-disabled=true]{color:var(--grey);box-shadow:inset 0 0 0 2px var(--line);cursor:default}
+/* Both choices side by side, right above the button */
+.r-start{border:0;margin:auto 0 0;padding:0;min-width:0}.r-start legend{padding:22px var(--pad) 12px}
+.r-start>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10.5rem),1fr));gap:2px;margin-bottom:2px}
+.r-when{position:relative;min-height:80px;padding:14px 14px 14px var(--pad);background:var(--mint);cursor:pointer}
+.r-when+.r-when{padding-left:16px}
+.r-when{padding:16px 52px 16px var(--pad)}.r-when .tick{position:absolute;right:14px;top:16px}
+.r-when input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}.r-when:has(:focus-visible){outline:3px solid var(--ink);outline-offset:-3px}
+.r-when b{display:block;font:700 1.25rem/1.5rem var(--display)}.r-when small{display:block;margin-top:2px;font:400 1rem/1.25rem var(--text-face)}
+.r-when:has(:checked){background:var(--green)}.r-when:has(:checked) .tick{color:var(--deep);box-shadow:none}
+
+/* ----- Next week: what is on it ----- */
+.r-set{--art:236px}
+.r-set .r-words{padding-top:14px}.r-set .pill{margin-top:16px;background:var(--white);box-shadow:none}
+.r-menu section{padding-top:20px}.r-menu section+section{border-top:8px solid var(--mist)}
+.r-menu h2{padding:0 var(--pad);display:flex;align-items:baseline;gap:10px}.r-menu h2 small{font:400 1rem/1.25rem var(--text-face);color:var(--grey)}
+.r-meal{display:flex;align-items:center;gap:12px;min-height:96px;margin:0 var(--pad)}.r-meal+.r-meal{border-top:1px solid var(--line)}
+.r-meal .plate{width:72px}.r-meal .r-swap{background:var(--mint)}
+.r-meal .r-name b{font:500 1.25rem/1.5rem var(--text-face)}
+.r-shop{min-height:72px;border-top:8px solid var(--mist)}.r-shop .ic{color:var(--grey)}
+.r-off{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 20px;padding:16px var(--pad) 28px;border-top:1px solid var(--line)}.r-off .t-small{color:var(--grey)}
+.r-picks{margin-top:16px}
+
+@media(hover:hover){
+ .r-plates button:hover .plate,.r-up:hover .plate{transform:rotate(-14deg)}.r-up .plate{transition:transform 280ms var(--e-land)}
+ .r-heart:not([aria-pressed=true]):hover{background:var(--mint)}.r-when:hover .tick{box-shadow:inset 0 0 0 3px var(--ink)}
+ button.r-name:enabled:hover b,.r-up:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+ .r-undo:hover{background:var(--mist)}
+}
+
+/* Tall phones have room for the full title under Back */
+@media(min-height:760px){.r-next form .r-words{padding:72px var(--pad) 0}.r-next form h1{font-size:var(--poster);line-height:1}.r-next form .r-words .t-text{margin-top:8px}}
+/* ===== Small phones ===== */
+@media(max-width:350px){.r-up{padding-right:140px}.r-up .plate{width:150px}.r-prep{flex-wrap:wrap}.r-recap h1{gap:10px}}
+
+/* ===== A phone on its side ===== */
+
+/* Desktop: "When?" follows the choices; the next dish fills what is left */
+
+/* Tablets: the title of Next week keeps clear of the bar above */
+

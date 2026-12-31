@@ -8,13 +8,220 @@ datasource db {
   provider = "postgresql"
 }
 
+/// An account. It keeps one home, which every phone signed in to it shares.
 model User {
-  id        String   @id @default(uuid(7)) @db.Uuid
+  id           String     @id @default(uuid(7)) @db.Uuid
   /// E.164 format, e.g. +919876543210
-  phone     String   @unique
-  name      String?
-  createdAt DateTime @default(now()) @map("created_at")
-  updatedAt DateTime @updatedAt @map("updated_at")
+  phone        String?    @unique
+  /// Lower case, and always proven: by our code, or by Google
+  email        String?    @unique
+  googleId     String?    @unique @map("google_id")
+  /// Salted scrypt. Empty until they choose a password.
+  passwordHash String?    @map("password_hash")
+  name         String?
+  /// When they agreed to the Terms and the Privacy Policy
+  agreedAt     DateTime?  @map("agreed_at")
+  createdAt    DateTime   @default(now()) @map("created_at")
+  updatedAt    DateTime   @updatedAt @map("updated_at")
+  home         Household?
 
   @@map("users")
+}
+
+/// A code sent to an email address or a mobile number
+model SignInCode {
+  id          String    @id @default(uuid(7)) @db.Uuid
+  sentTo      String    @map("sent_to")
+  householdId String    @map("household_id") @db.Uuid
+  codeHash    String    @map("code_hash")
+  attempts    Int       @default(0)
+  expiresAt   DateTime  @map("expires_at")
+  createdAt   DateTime  @default(now()) @map("created_at")
+  household   Household @relation(fields: [householdId], references: [id], onDelete: Cascade)
+
+  @@index([sentTo, createdAt])
+  @@map("sign_in_codes")
+}
+
+/// A phone that opens a home. It keeps a random token from first use, with or without an account.
+model Device {
+  /// SHA-256 of the token. The token itself is never stored.
+  tokenHash   String    @id @map("token_hash")
+  householdId String    @map("household_id") @db.Uuid
+  createdAt   DateTime  @default(now()) @map("created_at")
+  household   Household @relation(fields: [householdId], references: [id], onDelete: Cascade)
+
+  @@index([householdId])
+  @@map("devices")
+}
+
+/// The people someone cooks for: their answers and weeks.
+model Household {
+  id        String       @id @default(uuid(7)) @db.Uuid
+  /// Empty until they sign up
+  userId    String?      @unique @map("user_id") @db.Uuid
+  lat       Float?
+  lng       Float?
+  areaName  String?      @map("area_name")
+  /// Answers to questions 1 to 14
+  answers   Json?
+  createdAt DateTime     @default(now()) @map("created_at")
+  updatedAt DateTime     @updatedAt @map("updated_at")
+  plans     WeekPlan[]
+  devices   Device[]
+  codes     SignInCode[]
+  user      User?        @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("households")
+}
+
+model Ingredient {
+  key       String         @id
+  data      Json
+  createdAt DateTime       @default(now()) @map("created_at")
+  updatedAt DateTime       @updatedAt @map("updated_at")
+  products  StoreProduct[]
+
+  @@map("ingredients")
+}
+
+model Recipe {
+  id        String          @id
+  data      Json
+  active    Boolean         @default(true)
+  createdAt DateTime        @default(now()) @map("created_at")
+  updatedAt DateTime        @updatedAt @map("updated_at")
+  variants  RecipeVariant[]
+
+  @@map("recipes")
+}
+
+/// A recipe changed for a need, such as "allergy:dairy". Reused by everyone with the same need.
+model RecipeVariant {
+  id        String   @id @default(uuid(7)) @db.Uuid
+  recipeId  String   @map("recipe_id")
+  needKey   String   @map("need_key")
+  /// Null when the dish does not work without the ingredient.
+  data      Json?
+  createdAt DateTime @default(now()) @map("created_at")
+  recipe    Recipe   @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+
+  @@unique([recipeId, needKey])
+  @@map("recipe_variants")
+}
+
+/// A pack in a store, matched to one of our ingredients.
+model StoreProduct {
+  id            String         @id @default(uuid(7)) @db.Uuid
+  store         String
+  sku           String
+  name          String
+  /// Grams (or millilitres) in one pack
+  grams         Float
+  ingredientKey String         @map("ingredient_key")
+  /// Always "blinkit"
+  source        String
+  ingredient    Ingredient     @relation(fields: [ingredientKey], references: [key], onDelete: Cascade)
+  prices        ProductPrice[]
+
+  @@unique([store, sku, ingredientKey])
+  @@map("store_products")
+}
+
+/// Price history. The newest row for a zone is the price in use.
+model ProductPrice {
+  id        String       @id @default(uuid(7)) @db.Uuid
+  productId String       @map("product_id") @db.Uuid
+  zone      String
+  /// Paise
+  price     Int
+  inStock   Boolean      @default(true) @map("in_stock")
+  seenAt    DateTime     @default(now()) @map("seen_at")
+  product   StoreProduct @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId, zone, seenAt(sort: Desc)])
+  @@map("product_prices")
+}
+
+/// One fetch of an area's prices
+model PriceRefresh {
+  id          String     @id @default(uuid(7)) @db.Uuid
+  store       String
+  zone        String
+  status      String
+  note        String?
+  prices      Int        @default(0)
+  /// "area" for everything, "extra" for ingredients that came later
+  kind        String     @default("area")
+  /// The ingredients that were searched, and those with no product
+  keys        String[]   @default([])
+  missing     String[]   @default([])
+  /// Moves while a server works on it
+  heartbeatAt DateTime   @default(now()) @map("heartbeat_at")
+  startedAt   DateTime   @default(now()) @map("started_at")
+  finishedAt  DateTime?  @map("finished_at")
+  runs        ApifyRun[]
+
+  @@index([store, zone, startedAt(sort: Desc)])
+  @@map("price_refreshes")
+}
+
+/// A paid run. It is written before it starts, so the monthly limit always counts it.
+model ApifyRun {
+  id         String       @id @default(uuid(7)) @db.Uuid
+  refreshId  String       @map("refresh_id") @db.Uuid
+  pass       Int
+  terms      String[]
+  runId      String?      @map("run_id")
+  maxUsd     Float        @map("max_usd")
+  costUsd    Float?       @map("cost_usd")
+  results    Int          @default(0)
+  startedAt  DateTime     @default(now()) @map("started_at")
+  finishedAt DateTime?    @map("finished_at")
+  refresh    PriceRefresh @relation(fields: [refreshId], references: [id], onDelete: Cascade)
+
+  @@index([refreshId])
+  @@index([startedAt])
+  @@map("apify_runs")
+}
+
+model WeekPlan {
+  id          String    @id @default(uuid(7)) @db.Uuid
+  householdId String    @map("household_id") @db.Uuid
+  /// draft (hidden, before question 15), active, next or done
+  status      String
+  weekStart   DateTime  @map("week_start") @db.Date
+  answers     Json
+  meals       Json
+  /// Paise
+  budget      Int
+  minimum     Int
+  maximum     Int
+  grocery     Json      @default("{}")
+  /// Grams left over from the week before
+  stock       Json      @default("{}")
+  /// Earlier versions, for Undo
+  history     Json      @default("[]")
+  /// Which prices it was last shown with, to say why its total changed
+  priced      Json      @default("{}")
+  /// Guards against two changes at once
+  revision    Int       @default(0)
+  createdAt   DateTime  @default(now()) @map("created_at")
+  updatedAt   DateTime  @updatedAt @map("updated_at")
+  household   Household @relation(fields: [householdId], references: [id], onDelete: Cascade)
+
+  @@index([householdId, status])
+  @@map("week_plans")
+}
+
+/// What a typed word means, worked out once by AI: "singdana" is peanuts.
+model WordMeaning {
+  field     String
+  word      String
+  /// Ingredient keys, allergen groups or cuisine ids
+  ids       String[]
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@id([field, word])
+  @@map("word_meanings")
 }

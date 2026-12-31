@@ -1,0 +1,112 @@
+/* This week (w-), a dish and the meal sheets (d-). Phone first; 600px: words beside the plate; 1024px: the board. */
+
+/* ===== The poster: tonight. The plate is wider than the phone, cut by the top and the right wall. ===== */
+.w-now{position:relative;overflow:clip;display:flex;flex-direction:column;isolation:isolate}
+.w-art{position:relative;flex:none;height:clamp(118px,calc(var(--view)*.305),248px)}.w-art[data-dish]{cursor:pointer}
+.w-art .plate{position:absolute;width:106.7%;left:19%;bottom:-18px}
+.w-txt{position:relative;padding:0 var(--pad) 16px}
+.w-when{font:700 1.25rem/1.625rem var(--display)}.on-deep .w-when{color:var(--butter)}
+.w-now h1{margin:2px 0 10px}.w-now h1 button{display:block;width:100%;font:inherit;letter-spacing:inherit;text-wrap:inherit;border-radius:8px}
+/* Title steps, chosen by fitTitles() */
+h1[data-fit].s2{font-size:calc(var(--fit,var(--poster))*.85)}h1[data-fit].s3{font-size:calc(var(--fit,var(--poster))*.72)}h1[data-fit].s4{font-size:calc(var(--fit,var(--poster))*.56);line-height:1.06}
+.w-now .facts{gap:0 16px}.w-txt .trio{margin-top:14px}
+.w-say{font:400 1.125rem/1.5rem var(--text-face);max-width:34ch;text-wrap:balance}
+.w-acts{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:8px}
+/* Start cooking is always in view until the poster has gone by */
+.w-go{position:sticky;bottom:0;z-index:3;margin-top:auto}
+.w-form{margin-top:14px}.w-form .field{border-color:var(--white)}.w-form .field:focus{border-color:var(--yellow)}
+/* Today is cooked: say so first */
+.w-rest{position:relative;z-index:1;display:flex;align-items:center;gap:12px;min-height:56px;padding:8px var(--pad);background:var(--green);color:var(--ink)}
+.w-rest b{font:700 1.25rem/1.5rem var(--display)}.w-rest .tick{background:var(--white);color:var(--deep)}
+/* The poster alone on the page: no answers yet, or between two weeks */
+.w-whole{min-height:var(--view)}.w-whole .w-art{flex:1;height:auto;min-height:118px}.w-whole .w-txt{padding-top:16px;padding-bottom:28px}
+.w-over{min-height:calc(var(--view) - 64px)}.w-party{min-height:calc(var(--view) - 252px)}:is(.w-over,.w-party) .w-art{flex:1;height:auto;min-height:118px}
+.w-over .w-txt,.w-party .w-txt,.w-clear .w-txt,.w-stuck .w-txt{padding-top:12px}
+
+/* ===== Bands under the poster: heat and time are peach; what needs doing now has the orange mark ===== */
+.w-band{display:flex;align-items:center;gap:14px;min-height:72px;padding:10px var(--pad);background:var(--peach);font:400 1.0625rem/1.375rem var(--text-face)}
+.w-band p{flex:1;min-width:0}.w-band b{font-weight:700}
+.w-band i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--white);flex:none}.w-band.hot i{background:var(--orange)}.w-band.hot p{font-weight:500}.w-band.ok i{background:var(--green)}
+.w-band .pill{flex:none;background:var(--white)}.w-band .pill[aria-pressed=true]{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--grey);padding-left:14px}
+.w-band+.w-band{border-top:1px solid var(--white)}
+
+/* ===== How much is cooked, and the seven days ===== */
+.w-status{padding:12px 0 20px}.w-status .week7>*{padding:6px 0}
+.w-count{display:flex;align-items:center;gap:8px;width:100%;min-height:52px;padding:4px var(--pad)}
+.w-count b{flex:1;font:700 1.5rem/1.75rem var(--display)}.w-count>span:not(.sr){font:400 1.0625rem/1.375rem var(--text-face);color:var(--grey)}
+.week7 .fill .ic{animation:w-land 200ms 420ms var(--e-slide) both}@keyframes w-land{from{transform:scale(0)}}
+
+/* ===== The coming days: the day at the left, its meals beside it ===== */
+.w-day{position:relative;display:grid;grid-template-columns:calc(var(--pad) + min(4.25rem,24cqw)) minmax(0,1fr)}
+.w-day::before,.w-late::before,.w-days+.w-aside::before{content:'';position:absolute;top:0;left:var(--pad);right:var(--pad);height:1px;background:var(--line);z-index:1}
+.w-day h2{padding:22px 0 12px var(--pad)}.w-day h2 b{display:block;font:700 1.25rem/1.5rem var(--display)}.w-day h2 small{display:block;font:400 1rem/1.25rem var(--text-face);color:var(--grey)}
+.w-leaf{display:block;margin-top:4px;color:var(--deep)}
+.w-meal u{text-underline-offset:4px;text-decoration-thickness:2px}
+.w-day .row{padding-left:0}.w-day .row+.row::before{left:0}
+.w-meal>.tick{flex:none}
+
+/* Not cooked, asides, cooked, groceries, next week */
+.w-late{position:relative;padding-top:20px}.w-late header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--pad)}.w-late>p{padding:0 var(--pad) 4px;color:var(--grey);font-size:1rem;line-height:1.25rem}
+.w-aside{position:relative;display:grid;grid-template-columns:24px minmax(0,1fr);gap:0 14px;padding:18px var(--pad) 6px;background:var(--mist);font:400 1.0625rem/1.5rem var(--text-face)}
+.w-aside>div{grid-column:2;display:flex;flex-wrap:wrap;gap:0 24px}
+.w-cooked summary{min-height:64px;background:var(--mint);cursor:pointer;list-style:none}.w-cooked summary::-webkit-details-marker{display:none}.w-cooked summary>span:not(.tick){flex:1}.w-cooked summary>.tick{flex:none}
+.w-cooked summary .ic:last-child{transition:transform 200ms var(--e-slide)}.w-cooked[open] summary>.ic{transform:rotate(180deg)}
+.w-cooked .row{border:0}.w-cooked summary+.row::before{display:none}.w-cooked>button.row{min-height:72px}
+.w-last summary{background:var(--mist)}
+.w-shop i{display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--yellow);flex:none}
+.w-plan{min-height:72px}.w-shop+.w-plan::before{content:'';position:absolute;top:0;left:var(--pad);right:var(--pad);height:1px;background:var(--line)}
+.w-plan.soon{min-height:96px;background:var(--mint)}.w-plan.soon b{font-size:1.5rem;line-height:1.75rem}
+.w-nextweek header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;padding:24px var(--pad) 20px;background:var(--mint)}.w-nextweek header p{font-size:1.0625rem;margin-top:2px}
+.w-pills{display:flex;gap:8px}.w-pills .pill{background:var(--white)}
+.w-nextweek .w-day:first-child::before{display:none}
+
+/* ===== A dish. A light page: the plate lies on mint, the words and lists on white ===== */
+.d-page{min-height:var(--view);display:flex;flex-direction:column}.d-left{display:contents}
+.d-field{position:relative;z-index:0;overflow:clip;flex:none;height:224px}
+.d-art{height:100%}.d-art .plate{position:absolute;left:0;right:0;margin-inline:auto;bottom:20px;width:min(100%,400px)}
+.d-txt{padding:18px var(--pad) 20px}.d-when{font:500 1.0625rem/1.375rem var(--text-face);color:var(--deep)}
+.d-title{--fit:2.5rem;margin:2px 0 8px;font-size:var(--fit);line-height:1.05;letter-spacing:-.015em;overflow-wrap:break-word}
+.d-txt .facts{gap:0 16px;font-weight:400}.d-txt .trio{margin-top:14px}.d-one{margin-top:12px}
+.d-page .w-band{flex:none}
+.d-ing,.d-steps{padding:24px var(--pad) 8px}.d-ing header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 16px;margin-bottom:8px}.d-ing header p{color:var(--grey);font-size:1rem}
+.d-ing{position:relative}.d-txt+.d-ing::before,.d-foot+.d-ing::before{content:'';position:absolute;top:0;left:var(--pad);right:var(--pad);height:1px;background:var(--line)}
+.d-ing li{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:11px 0;font:500 1.125rem/1.5rem var(--text-face)}.d-ing li+li{border-top:1px solid var(--line)}.d-ing li span{min-width:0}.d-ing li b{font-weight:700;text-align:right;white-space:nowrap}
+.d-steps{padding-top:28px;padding-bottom:28px}.d-steps ol{counter-reset:s;margin-top:16px}.d-steps li{counter-increment:s;position:relative;padding:0 0 20px 48px;font-size:1.125rem;line-height:1.625rem}
+.d-steps li::before{content:counter(s);position:absolute;left:0;top:-3px;font:700 2rem/1 var(--display);color:var(--deep)}
+.d-steps small{display:inline-flex;align-items:center;gap:6px;margin-top:6px;padding:3px 12px 3px 8px;border-radius:99px;background:var(--peach);font:500 1rem/1.375rem var(--text-face)}
+.d-say{color:var(--grey);font-size:1rem;line-height:1.375rem}
+.d-swap{background:var(--white);padding-bottom:12px}.d-swap .t-head{padding:28px var(--pad) 8px;border-top:8px solid var(--mist)}
+.d-all{min-height:64px}.d-all::before{content:'';position:absolute;top:0;left:var(--pad);right:var(--pad);height:1px;background:var(--line)}
+.d-foot{order:9}
+
+/* ===== Sheets ===== */
+.d-sub{font:400 1.0625rem/1.5rem var(--text-face);color:var(--grey);margin-bottom:16px}
+.d-filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}.d-filters .pill{padding-inline:16px}
+.d-pick{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 104px;gap:12px 16px;padding:20px var(--pad)}
+.d-pick+.d-pick::before{content:'';position:absolute;top:0;left:var(--pad);right:var(--pad);height:1px;background:var(--line)}
+.d-pick h3{font-size:1.375rem;line-height:1.5rem}.d-pick p{font:400 1rem/1.375rem var(--text-face);color:var(--grey)}.d-pick h3+p{margin-top:4px}.d-pick .why{color:var(--deep);font-weight:500}
+.d-pick>.plate{width:104px;align-self:start}.d-pacts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 12px}.d-pacts .pill{min-width:120px}.d-pacts .act{padding:0 8px}
+.d-more{min-height:64px;flex:none}.d-more::before{content:'';position:absolute;top:0;left:var(--pad);right:var(--pad);height:1px;background:var(--line)}
+.d-none{padding:28px 0;font-size:1.125rem}.d-links{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:16px}
+.row.d-to{min-height:72px;flex-wrap:wrap}.d-to>span.d-date{flex:0 0 7.25rem}.d-to>.d-there{flex:1 1 6rem;min-width:0;font:400 1.0625rem/1.375rem var(--text-face)}.d-to u{flex:none;font:500 1.0625rem/1.375rem var(--text-face);text-underline-offset:5px;text-decoration-thickness:2px}
+.d-to[aria-disabled]{cursor:default;color:var(--grey)}.d-to.here{background:var(--mint);color:var(--ink)}.d-moves li:has(.here)+li .row::before,.d-to.here::before{display:none}
+.row.d-skip{min-height:72px;margin-top:16px;flex:none}.d-skip::before{content:'';position:absolute;inset:-16px 0 auto;height:8px;background:var(--mist)}
+.d-own{margin:8px 0 28px}.d-own .trio{margin-top:20px}
+
+@media(hover:hover){
+ .w-meal .plate,.d-alts .plate,.w-art .plate{transition:transform 280ms var(--e-land)}
+ button.row:hover .plate,.w-art[data-dish]:hover .plate{transform:rotate(-14deg)}
+ .w-now h1 button:hover{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}
+ .w-cooked summary:hover b,.w-count:is(button):hover b,.week7 button:hover span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+}
+
+/* Two days side by side where a name has room */
+
+/* Small desktop windows */
+
+/* ================= Very small phones, and phones on their side ================= */
+@media(max-width:350px){.w-day{grid-template-columns:calc(var(--pad) + 58px) minmax(0,1fr)}.row .plate{width:64px}.w-shop i{width:64px;height:64px}.d-field{height:180px}.d-title{--fit:2.125rem}.d-pick{grid-template-columns:minmax(0,1fr) 84px}.d-pick>.plate{width:84px}.d-pacts .pill{min-width:0;flex:1}.row.d-to{gap:12px}.d-to>span.d-date{flex-basis:5.5rem}.d-date b{font-size:1.125rem}}
+@media(max-height:640px){.w-ask .w-art{height:76px}.w-ask h1{margin-bottom:6px}}
+
+/* Desktop days: the first one starts nearer the margin above it; what is cooked today has the same white tick */
+

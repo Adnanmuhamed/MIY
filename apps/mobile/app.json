@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "MIY",
+    "name": "Meal It Yourself",
     "slug": "miy",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -23,7 +23,20 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "plugins": ["expo-router", "expo-secure-store", "expo-localization"],
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-localization",
+      "expo-image",
+      "expo-font",
+      "expo-splash-screen",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Meal It Yourself uses your location to find prices near your home."
+        }
+      ]
+    ],
     "scheme": "miy",
     "experiments": {
       "typedRoutes": true

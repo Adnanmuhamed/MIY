@@ -5,3 +5,8 @@ coverage
 apps/api/src/generated
 apps/api/prisma/migrations
 package-lock.json
+docs
+PROMPT.md
+apps/api/data/recipes.json
+apps/api/data/areas.json
+apps/mobile/src/art

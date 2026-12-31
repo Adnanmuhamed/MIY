@@ -25,6 +25,8 @@ export function createApp() {
   app.use(helmet());
   app.use(cors({ origin: env.CORS_ORIGINS, credentials: true }));
   app.use(globalLimiter);
+  // Only admins send large bodies: a batch of new recipes.
+  app.use('/v1/admin', express.json({ limit: '2mb' }));
   app.use(express.json({ limit: '100kb' }));
 
   app.use(routes);
